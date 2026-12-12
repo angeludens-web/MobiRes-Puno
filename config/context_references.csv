@@ -1,0 +1,9 @@
+ref_id,source,year,scope,what_it_provides,access,usage_rule
+ucsm_2025,Tesis Coaquira Adco (UCSM),2025,Validacion,Lista completa de ARGs de Bahia (28) y Chimu (35) en Anexos 2 y 3 con drug_class/mechanism/breadth/percent_id (CARD 3.2.6 + MEGAHIT),Repositorio UCSM (PDF abierto),Usar en Fase 4 para reproduccion y comparacion respetuosa de criterios
+una_puno_2024,Tesis Mayta Mendizabal (UNA Puno),2024,Metodos y contexto,Metodos de campo y laboratorio del lago; taxonomia con MetaPhlAn4,Repositorio UNA Puno (CC BY 4.0),Citar metodos de campo y no presentar taxonomia como hallazgo nuevo
+ferro_2025,Ferro et al. (Scientifica),2025,Contexto qPCR (2019),qPCR 2019 en Bahia: 16S 2.5e5-2.4e6 copias/mL; intI1 en todos los puntos; blaTEM y qacEd1 puntuales,PMC (acceso abierto),Solo orden de magnitud y contexto historico (no mediciones de estas muestras)
+heliyon_2021,Articulo laguna Espinar (Heliyon),2021,Contexto ambiental (2019),Parametros ambientales de laguna Espinar (enero-febrero 2019),PMC (acceso abierto),Solo contexto bibliografico de otros anios
+sinia_2010,Informe SINIA (Espinar),2010,Contexto ambiental (2010),DBO y coliformes de afluente y efluente de Espinar,SINIA (PDF abierto),Solo contexto bibliografico de otros anios
+rica_2023,Metales en sedimentos de la Bahia (Rev. Int. Contam. Ambient.),2023,Contexto metales (sedimentos 2023),Cu Cr Pb Zn Ni y As en temporadas de lluvia y seca de 2023,SciELO (acceso abierto),Contexto de otra matriz/anio; nunca inferir causalidad en estas muestras
+moreno_2017,Moreno Terrazas et al. (Rev. Investig. Altoandinas),2017,Contexto metales (agua 2017),Metales totales en agua de la Bahia,Revista UNA Puno (abierto),Contexto bibliografico; no son mediciones de las 4 muestras
+lodos_2019,Tesis lodos laguna secundaria de Espinar,2019,Contexto metales (lodos 2019),Metales en lodos de Espinar secundaria,Repositorio abierto,Contexto bibliografico de otra matriz/anio

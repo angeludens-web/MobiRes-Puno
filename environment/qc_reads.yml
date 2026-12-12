@@ -1,0 +1,13 @@
+name: mobires-qc
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - fastp
+  - fastqc
+  - multiqc
+  - seqtk
+  - pigz
+  - wget
+  - curl

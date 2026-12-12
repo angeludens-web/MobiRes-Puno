@@ -1,0 +1,14 @@
+name: mobires-mobilome
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - megahit
+  - prodigal
+  - genomad
+  - checkv
+  - integron_finder
+  - mob_suite
+  - samtools
+  - minimap2

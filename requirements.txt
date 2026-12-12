@@ -1,0 +1,11 @@
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scipy>=1.13
+matplotlib>=3.9
+seaborn>=0.13
+biopython>=1.84
+pyarrow>=17.0
+tqdm>=4.66
+requests>=2.32
+pytest>=8.3
+nbformat>=5.10

@@ -1,0 +1,15 @@
+name: mobires-resistome
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - rgi
+  - kma
+  - diamond
+  - bowtie2
+  - samtools
+  - blast
+  - pip
+  - pip:
+      - args-oap

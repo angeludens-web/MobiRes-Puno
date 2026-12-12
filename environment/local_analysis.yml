@@ -1,0 +1,17 @@
+name: mobires-local
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas>=2.2
+  - numpy>=1.26
+  - scipy>=1.13
+  - matplotlib>=3.9
+  - seaborn>=0.13
+  - biopython>=1.84
+  - pyarrow>=17.0
+  - tqdm>=4.66
+  - requests>=2.32
+  - pytest>=8.3
+  - jupyterlab
+  - nbformat>=5.10

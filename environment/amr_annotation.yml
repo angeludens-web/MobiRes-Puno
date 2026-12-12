@@ -1,0 +1,12 @@
+name: mobires-amr
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - ncbi-amrfinderplus
+  - diamond
+  - hmmer
+  - mmseqs2
+  - biopython
+  - pandas
