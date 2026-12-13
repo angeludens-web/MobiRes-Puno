@@ -16,11 +16,11 @@ Siguiendo el diseño del roadmap v3 (sección 3.2), cada grupo de herramientas s
 
 | Recurso | Versión exacta instalada | Fecha de descarga/ejecución | Notas |
 | :--- | :--- | :--- | :--- |
-| fastp / FastQC / MultiQC | _pendiente_ | _YYYY-MM-DD_ | Fase 1 |
-| ARGs-OAP / SARG | _pendiente_ | _YYYY-MM-DD_ | Fase 1 |
-| RGI + CARD (actual) | _pendiente_ | _YYYY-MM-DD_ | Fase 1 / 4 |
+| fastp / FastQC / MultiQC | fastp `1.4.0` / FastQC `0.13.0` / MultiQC `1.35` | 2026-12-13 | Fase 1 (Colab, micromamba `env_qc`) |
+| ARGs-OAP / SARG | `4.0.0` (según `args_oap --version`; SARG incluida en el paquete) | 2026-12-13 | Fase 1 |
+| RGI + CARD (actual) | RGI `6.0.8` + CARD `4.0.2` (bwt con KMA) | 2026-12-13 | Fase 1 / 4 |
 | CARD 3.2.6 (archivada) | `3.2.6` | _YYYY-MM-DD_ | Fase 4 (reproducción UCSM) |
-| BacMet2 (EXP) | _pendiente_ | _YYYY-MM-DD_ | Fase 1 / 3 |
+| BacMet2 (EXP) | EXP, 753 secuencias; DIAMOND `2.2.9`; IntI1 UniProt Q79JW0 | 2026-12-13 | Fase 1 / 3 |
 | MEGAHIT (Colab; Galaxy alternativa) | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
 | Kraken2 + Bracken (Galaxy Europe) | _pendiente_ | _YYYY-MM-DD_ | Fase 1 / 2 |
 | Prodigal | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |

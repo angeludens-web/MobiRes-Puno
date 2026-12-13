@@ -1,0 +1,10 @@
+﻿2026-12-13 13:26 UTC
+fastp 1.4.0
+FastQC v0.13.0
+multiqc, version 1.35
+4.0.0
+6.0.8
+CARD 4.0.2
+diamond version 2.2.9
+BacMet2 EXP: 753 secuencias
+IntI1: UniProt Q79JW0

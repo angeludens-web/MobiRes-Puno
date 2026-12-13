@@ -227,11 +227,11 @@ MobiRes-Puno/                          # GitHub
 - [ ] *(Opcional, no bloqueante)* Enviar un correo corto de cortesía al laboratorio depositante y a los asesores informando del reanálisis.
 
 ### Fase 1 (Semana 2): QC y resistoma por lecturas
-- [ ] `fastp` (`-q 20 -l 50 --detect_adapter_for_pe`) + FastQC + MultiQC.
-- [ ] **ARGs-OAP v3:** abundancia de ARGs normalizada por copias de 16S y por célula.
-- [ ] **RGI bwt** (KMA, CARD actual): ARGs por lecturas con métricas de cobertura por gen.
-- [ ] **MRGs por lecturas:** `DIAMOND blastx` contra BacMet EXP (umbrales declarados, p. ej. identidad ≥ 80% y alineamiento ≥ 25 aa), normalizado por millón de lecturas.
-- [ ] ***intI1* por lecturas:** `DIAMOND blastx` contra una secuencia de referencia de IntI1 de clase 1 (NCBI). Comparar el orden de magnitud con el qPCR de 2019 solo como contexto.
+- [x] `fastp` (`-q 20 -l 50 --detect_adapter_for_pe`) + FastQC + MultiQC.
+- [x] **ARGs-OAP v3:** abundancia de ARGs normalizada por copias de 16S y por célula.
+- [x] **RGI bwt** (KMA, CARD actual): ARGs por lecturas con métricas de cobertura por gen.
+- [x] **MRGs por lecturas:** `DIAMOND blastx` contra BacMet EXP (umbrales declarados, p. ej. identidad ≥ 80% y alineamiento ≥ 25 aa), normalizado por millón de lecturas.
+- [x] ***intI1* por lecturas:** `DIAMOND blastx` contra una secuencia de referencia de IntI1 de clase 1 (NCBI). Comparar el orden de magnitud con el qPCR de 2019 solo como contexto.
 - [ ] Kraken2 + Bracken en Galaxy (contexto taxonómico, no resultado central).
 - [ ] **Hitos:** heatmap de clases de ARGs y MRGs por muestra; tabla de *intI1* normalizado.
 
@@ -436,7 +436,7 @@ Usar el extractor reanudable del roadmap v2 (sección 5.2): ordena por longitud,
 **Núcleo**
 - [ ] 8 FASTQ descargados con MD5 verificado y tabla de lotes.
 - [x] `ucsm_args_anexos.csv` transcrito.
-- [ ] MultiQC + resistoma por lecturas (ARGs, MRGs, *intI1*) normalizado.
+- [x] MultiQC + resistoma por lecturas (ARGs, MRGs, *intI1*) normalizado.
 - [ ] Ensamblajes con estadísticas; catálogo de plásmidos, virus e integrones.
 - [ ] Tabla maestra con contexto de cada ARG/MRG; fracción móvil por muestra; co-localización.
 - [ ] Comparaciones dentro de cada par.
