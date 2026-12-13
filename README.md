@@ -43,7 +43,7 @@ MobiRes-Puno/
 ├── config/
 │   ├── samples.csv                     # Metadatos públicos verificados de las 4 muestras
 │   ├── urls_md5.tsv                    # URLs directas ENA + checksums MD5 (8 archivos FASTQ)
-│   ├── ucsm_args_anexos.csv            # Plantilla para transcripción de Anexos 2 y 3 (UCSM 2025)
+│   ├── ucsm_args_anexos.csv            # Transcripción de Anexos 2 y 3 (UCSM 2025): 71 ARGs
 │   └── context_references.csv          # Fuentes bibliográficas de contexto
 ├── notebooks/                          # Flujo reproducible para Google Colab + Drive
 │   ├── 00_descarga_verificacion.ipynb

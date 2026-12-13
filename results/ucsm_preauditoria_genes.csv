@@ -1,0 +1,72 @@
+site,run_accession,annex,gene,drug_class,resistance_mechanism,model,contig_coverage_breadth,contig_percent_id,rgi_criteria,notes,has_metrics,breadth_bin,identity_ok,breadth_ok,passes_strict_reported
+bahia_interior,SRR41599513,Anexo 2,AAC(6')-Ib7,aminoglycoside antibiotic,antibiotic inactivation,protein homolog,3.0534,100.0,no_reportado,p.74 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,Bifidobacterium adolescentis rpoB mutants conferring resistance to rifampicin,rifamycin antibiotic,antibiotic target alteration; antibiotic target replacement,protein homolog,,,no_reportado,p.74 tesis; sin cobertura/identidad en el anexo,False,sin_metricas,False,False,False
+bahia_interior,SRR41599513,Anexo 2,BlaB-20,carbapenem; penam,antibiotic inactivation,protein homolog,3.2,100.0,no_reportado,p.74 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,CARB-52,penam,antibiotic inactivation,protein homolog,2.0761,100.0,no_reportado,p.74 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,EreA2,macrolide antibiotic,antibiotic inactivation,protein homolog,,,no_reportado,p.74 tesis; sin cobertura/identidad en el anexo,False,sin_metricas,False,False,False
+bahia_interior,SRR41599513,Anexo 2,Erm(50),macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic,antibiotic target alteration,protein homolog,2.6515,100.0,no_reportado,p.74 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,Escherichia coli emrE,macrolide antibiotic,antibiotic efflux,protein homolog,6.3063,100.0,no_reportado,p.75 tesis; Tabla 12 lo llama Ecol_emrE,True,5-20%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,FIM-1,carbapenem; cephalosporin,antibiotic inactivation,protein homolog,2.6616,100.0,no_reportado,p.75 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,LHK-6,carbapenem; cephalosporin,antibiotic inactivation,protein homolog,1.7903,100.0,no_reportado,p.75 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,LRA-8,cephalosporin; penam,antibiotic inactivation,protein homolog,2.6144,100.0,no_reportado,p.75 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,LlmA 23S ribosomal RNA methyltransferase,lincosamide antibiotic,antibiotic target alteration,protein homolog,4.8611,100.0,no_reportado,p.75 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,MuxC,macrolide antibiotic; monobactam; tetracycline antibiotic; aminocoumarin antibiotic,antibiotic efflux,protein homolog,0.7715,100.0,no_reportado,p.75 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,Nocardia farcinica rox,rifamycin antibiotic,antibiotic inactivation,protein homolog,1.4768,100.0,no_reportado,p.75 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,OXA-31,carbapenem; cephalosporin; penam,antibiotic inactivation,protein homolog,2.5271,100.0,no_reportado,p.75 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,OXA-45,carbapenem; cephalosporin; penam,antibiotic inactivation,protein homolog,2.2642,100.0,no_reportado,p.75 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,SHV-123,carbapenem; cephalosporin; penam,antibiotic inactivation,protein homolog,3.69,100.0,no_reportado,p.75 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,VIM-69,carbapenem; cephalosporin; cephamycin; penam; penem,antibiotic inactivation,protein homolog,3.0075,100.0,no_reportado,p.76 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,aadS,aminoglycoside antibiotic,antibiotic inactivation,protein homolog,2.0833,100.0,no_reportado,p.76 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,adeB,glycylcycline; tetracycline antibiotic,antibiotic efflux,protein homolog,0.6757,100.0,no_reportado,p.76 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,almG,peptide antibiotic,antibiotic target alteration,protein homolog,2.9197,100.0,no_reportado,p.76 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,catV,phenicol antibiotic,antibiotic inactivation,protein homolog,7.2727,100.0,no_reportado,p.76 tesis,True,5-20%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,dfrB1,diaminopyrimidine antibiotic,antibiotic target replacement,protein homolog,8.8608,100.0,no_reportado,p.76 tesis,True,5-20%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,ermZ,macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic,antibiotic target alteration,protein homolog,2.4735,100.0,no_reportado,p.76 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,mefC,macrolide antibiotic,antibiotic efflux,protein homolog,,,no_reportado,p.76 tesis; sin cobertura/identidad en el anexo,False,sin_metricas,False,False,False
+bahia_interior,SRR41599513,Anexo 2,mphG,macrolide antibiotic,antibiotic inactivation,protein homolog,,,no_reportado,p.76 tesis; sin cobertura/identidad en el anexo,False,sin_metricas,False,False,False
+bahia_interior,SRR41599513,Anexo 2,nalC,macrolide antibiotic; fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; cephamycin; penam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; diaminopyrimidine antibiotic; sulfonamide antibiotic; phenicol antibiotic; penem,antibiotic efflux,protein overexpression,3.7383,100.0,no_reportado,p.77 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,salE,lincosamide antibiotic; streptogramin antibiotic; streptogramin A antibiotic; pleuromutilin antibiotic,antibiotic target protection,protein homolog,1.4706,100.0,no_reportado,p.77 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,sdrM,fluoroquinolone antibiotic; disinfecting agents and antiseptics,antibiotic efflux,protein homolog,1.5625,100.0,no_reportado,p.77 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,tcr3,tetracycline antibiotic,antibiotic efflux,protein homolog,0.9747,100.0,no_reportado,p.77 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,vanJ,glycopeptide antibiotic,antibiotic target alteration,protein homolog,2.4169,100.0,no_reportado,p.77 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,vanT gene in vanN cluster,glycopeptide antibiotic,antibiotic target alteration,protein homolog,1.1412,100.0,no_reportado,p.77 tesis,True,<5%,True,False,False
+bahia_interior,SRR41599513,Anexo 2,vanY gene in vanB cluster,glycopeptide antibiotic,antibiotic target alteration,protein homolog,30.855,50.56,no_reportado,p.78 tesis; Tabla 12/13 lo llama vanYB,True,20-80%,False,False,False
+captacion_chimu,SRR41599514,Anexo 3,APH(3')-IIIa,aminoglycoside antibiotic,antibiotic inactivation,protein homolog,2.6415,100.0,no_reportado,p.79 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,BRO-1,penam,antibiotic inactivation,protein homolog,2.5478,100.0,no_reportado,p.79 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,EVM-1,carbapenem,antibiotic inactivation,protein homolog,2.9412,100.0,no_reportado,p.79 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,GOB-11,carbapenem; cephalosporin; penam,antibiotic inactivation,protein homolog,2.7304,100.0,no_reportado,p.79 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,LRA-13,cephalosporin; penam,antibiotic inactivation,protein homolog,2.459,100.0,no_reportado,p.79 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,MAL-1,carbapenem,antibiotic inactivation,protein homolog,2.3256,100.0,no_reportado,p.80 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,MexW,macrolide antibiotic; fluoroquinolone antibiotic; tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,protein homolog,,,no_reportado,p.80 tesis; sin cobertura/identidad en el anexo,False,sin_metricas,False,False,False
+captacion_chimu,SRR41599514,Anexo 3,OCH-6,monobactam; cephalosporin; cephamycin; penam; penem,antibiotic inactivation,protein homolog,2.046,100.0,no_reportado,p.80 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,OXA-551,carbapenem; cephalosporin; penam,antibiotic inactivation,protein homolog,2.7027,100.0,no_reportado,p.80 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,OXA-726,carbapenem; cephalosporin; penam,antibiotic inactivation,protein homolog,3.3962,100.0,no_reportado,p.80 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,OXA-839,carbapenem; cephalosporin; penam,antibiotic inactivation,protein homolog,2.8986,100.0,no_reportado,p.80 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,OXA-926,carbapenem; cephalosporin; penam,antibiotic inactivation,protein homolog,2.6022,100.0,no_reportado,p.80 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,OprA,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; tetracycline antibiotic,antibiotic efflux,protein homolog,1.2821,100.0,no_reportado,p.81 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,POM-1,carbapenem,antibiotic inactivation,protein homolog,2.439,100.0,no_reportado,p.81 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,RbpA,rifamycin antibiotic,antibiotic target protection,protein homolog,,,no_reportado,p.81 tesis; sin cobertura/identidad en el anexo,False,sin_metricas,False,False,False
+captacion_chimu,SRR41599514,Anexo 3,Staphylococcus aureus LmrS,macrolide antibiotic; aminoglycoside antibiotic; oxazolidinone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,protein homolog,1.4553,100.0,no_reportado,p.81 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,TLA-3,fluoroquinolone antibiotic; monobactam; cephalosporin,antibiotic inactivation,protein homolog,2.2581,100.0,no_reportado,p.81 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,adeC,glycylcycline; tetracycline antibiotic,antibiotic efflux,protein homolog,1.2876,100.0,no_reportado,p.81 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,adeJ,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic; penem,antibiotic efflux,protein homolog,0.8499,100.0,no_reportado,p.81 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,almG,peptide antibiotic,antibiotic target alteration,protein homolog,2.5547,100.0,no_reportado,p.82 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,amrA,aminoglycoside antibiotic,antibiotic efflux,protein homolog,2.0,100.0,no_reportado,p.82 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,eptB,peptide antibiotic,antibiotic target alteration,protein homolog,1.2174,100.0,no_reportado,p.82 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,erm(32),macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic,antibiotic target alteration,protein homolog,2.4911,100.0,no_reportado,p.82 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penam; tetracycline antibiotic,antibiotic efflux,protein homolog,4.3902,100.0,no_reportado,p.82 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,lsaC,lincosamide antibiotic; streptogramin antibiotic; pleuromutilin antibiotic,antibiotic target protection,protein homolog,1.6227,100.0,no_reportado,p.82 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,mdsA,monobactam; carbapenem; cephalosporin; cephamycin; penam; phenicol antibiotic; penem,antibiotic efflux,protein homolog,1.7115,100.0,no_reportado,p.83 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,mdsB,monobactam; carbapenem; cephalosporin; cephamycin; penam; phenicol antibiotic; penem,antibiotic efflux,protein homolog,0.6629,100.0,no_reportado,p.83 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,mdtA,aminocoumarin antibiotic,antibiotic efflux,protein homolog,1.4423,100.0,no_reportado,p.83 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,mexM,phenicol antibiotic,antibiotic efflux,protein homolog,1.5544,100.0,no_reportado,p.83 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,msrH,macrolide antibiotic; streptogramin antibiotic,antibiotic target protection,protein homolog,1.6427,100.0,no_reportado,p.83 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,qacEdelta1,disinfecting agents and antiseptics,antibiotic efflux,protein homolog,,,no_reportado,p.83 tesis; sin cobertura/identidad en el anexo,False,sin_metricas,False,False,False
+captacion_chimu,SRR41599514,Anexo 3,rpoB2,rifamycin antibiotic,antibiotic target alteration; antibiotic target replacement,protein homolog,,,no_reportado,p.83 tesis; sin cobertura/identidad en el anexo,False,sin_metricas,False,False,False
+captacion_chimu,SRR41599514,Anexo 3,smeF,macrolide antibiotic; fluoroquinolone antibiotic; tetracycline antibiotic; phenicol antibiotic,antibiotic efflux,protein homolog,1.2848,100.0,no_reportado,p.84 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,tet(44),tetracycline antibiotic,antibiotic target protection,protein homolog,0.936,100.0,no_reportado,p.84 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,tet(K),tetracycline antibiotic,antibiotic efflux,protein homolog,1.7391,100.0,no_reportado,p.84 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,vanT gene in vanE cluster,glycopeptide antibiotic,antibiotic target alteration,protein homolog,1.2802,100.0,no_reportado,p.84 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,vanW gene in vanI cluster,glycopeptide antibiotic,antibiotic target alteration,protein homolog,20.5882,33.77,no_reportado,p.84 tesis; Tabla 13 lo llama vanWI,True,20-80%,False,False,False
+captacion_chimu,SRR41599514,Anexo 3,vanXY gene in vanG cluster,glycopeptide antibiotic,antibiotic target alteration,protein homolog,3.1373,100.0,no_reportado,p.84 tesis,True,<5%,True,False,False
+captacion_chimu,SRR41599514,Anexo 3,vanY gene in vanB cluster,glycopeptide antibiotic,antibiotic target alteration,protein homolog,42.7509,32.76,no_reportado,p.85 tesis; Tabla 12/13 lo llama vanYB,True,20-80%,False,False,False

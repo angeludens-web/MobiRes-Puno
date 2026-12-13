@@ -1,0 +1,4 @@
+site,run_accession,n_args_anexo,n_con_metricas,n_sin_metricas,amplitud_mediana_pct,amplitud_max_pct,n_amplitud_<5%,n_amplitud_5-20%,n_amplitud_20-80%,n_amplitud_>=80%,n_identidad_lt80,n_cumple_estricto
+bahia_interior,SRR41599513,32,28,4,2.57,30.86,24,3,1,0,1,0
+captacion_chimu,SRR41599514,39,35,4,2.26,42.75,33,0,2,0,2,0
+total,-,71,63,8,2.44,42.75,57,3,3,0,3,0

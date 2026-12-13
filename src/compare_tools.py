@@ -162,6 +162,59 @@ def validate_ucsm_reproduction(
     return merged
 
 
+BREADTH_BINS = [0.0, 5.0, 20.0, 80.0, float("inf")]
+BREADTH_LABELS = ["<5%", "5-20%", "20-80%", ">=80%"]
+
+
+def audit_ucsm_reported(
+    ucsm_df: pd.DataFrame,
+    min_breadth_pct: float = 80.0,
+    min_identity_pct: float = 80.0,
+) -> pd.DataFrame:
+    """Pre-auditoria de los Anexos 2 y 3 usando solo las metricas que reporta la tesis.
+
+    No requiere datos nuevos: clasifica cada ARG por amplitud de cobertura del contig
+    y por identidad, y marca si cumpliria el criterio estricto (amplitud e identidad
+    >= umbral). Es una diferencia de criterio, no una correccion de la tesis.
+    """
+    df = ucsm_df.copy()
+    breadth = pd.to_numeric(df["contig_coverage_breadth"], errors="coerce")
+    ident = pd.to_numeric(df["contig_percent_id"], errors="coerce")
+    df["has_metrics"] = breadth.notna() & ident.notna()
+    df["breadth_bin"] = pd.cut(breadth, bins=BREADTH_BINS, labels=BREADTH_LABELS, right=False).astype(object)
+    df.loc[~df["has_metrics"], "breadth_bin"] = "sin_metricas"
+    df["identity_ok"] = ident >= min_identity_pct
+    df["breadth_ok"] = breadth >= min_breadth_pct
+    df["passes_strict_reported"] = df["identity_ok"] & df["breadth_ok"]
+    return df
+
+
+def summarize_ucsm_audit(audited: pd.DataFrame) -> pd.DataFrame:
+    """Resumen por sitio de la pre-auditoria (una fila por sitio + total)."""
+
+    def _row(g: pd.DataFrame, label: str, run: str) -> Dict[str, object]:
+        m = g[g["has_metrics"]]
+        breadth = pd.to_numeric(m["contig_coverage_breadth"], errors="coerce")
+        row: Dict[str, object] = {
+            "site": label,
+            "run_accession": run,
+            "n_args_anexo": len(g),
+            "n_con_metricas": len(m),
+            "n_sin_metricas": int((~g["has_metrics"]).sum()),
+            "amplitud_mediana_pct": round(float(breadth.median()), 2) if len(m) else np.nan,
+            "amplitud_max_pct": round(float(breadth.max()), 2) if len(m) else np.nan,
+        }
+        for lab in BREADTH_LABELS:
+            row[f"n_amplitud_{lab}"] = int((m["breadth_bin"] == lab).sum())
+        row["n_identidad_lt80"] = int((~m["identity_ok"]).sum())
+        row["n_cumple_estricto"] = int(m["passes_strict_reported"].sum())
+        return row
+
+    rows = [_row(g, site, g["run_accession"].iloc[0]) for site, g in audited.groupby("site", sort=False)]
+    rows.append(_row(audited, "total", "-"))
+    return pd.DataFrame(rows)
+
+
 def paired_descriptive_fold_change(
     abundance_df: pd.DataFrame,
     value_col: str,
@@ -200,17 +253,32 @@ def paired_descriptive_fold_change(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Comparacion de herramientas y validacion UCSM (Fase 4).")
     parser.add_argument("--ucsm-csv", type=Path, default=Path("config/ucsm_args_anexos.csv"))
-    parser.add_argument("--rgi-contigs-csv", type=Path, required=True, help="CSV consolidado de RGI (CARD 3.2.6) con columna run_accession.")
+    parser.add_argument(
+        "--rgi-contigs-csv",
+        type=Path,
+        default=None,
+        help="CSV consolidado de RGI (CARD 3.2.6) con columna run_accession. Sin el, solo se hace la pre-auditoria.",
+    )
     parser.add_argument("--out-csv", type=Path, default=Path("results/ucsm_validation.csv"))
+    parser.add_argument("--audit-prefix", type=Path, default=Path("results/ucsm_preauditoria"))
     args = parser.parse_args()
 
     ucsm_df = pd.read_csv(args.ucsm_csv)
-    rgi_df = pd.read_csv(args.rgi_contigs_csv)
     if ucsm_df.empty:
         raise SystemExit(
             f"{args.ucsm_csv} esta vacio. Transcribe primero los Anexos 2 y 3 de la tesis UCSM."
         )
 
+    audited = audit_ucsm_reported(ucsm_df)
+    summary = summarize_ucsm_audit(audited)
+    args.audit_prefix.parent.mkdir(parents=True, exist_ok=True)
+    audited.to_csv(f"{args.audit_prefix}_genes.csv", index=False)
+    summary.to_csv(f"{args.audit_prefix}_resumen.csv", index=False)
+    print(summary.to_string(index=False))
+
+    if args.rgi_contigs_csv is None:
+        return
+    rgi_df = pd.read_csv(args.rgi_contigs_csv)
     res = validate_ucsm_reproduction(ucsm_df, rgi_df)
     args.out_csv.parent.mkdir(parents=True, exist_ok=True)
     res.to_csv(args.out_csv, index=False)

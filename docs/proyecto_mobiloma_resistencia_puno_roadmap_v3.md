@@ -52,12 +52,13 @@ Verificado en NCBI y ENA (diciembre 2026). Los FASTQ se descargan **directo de E
 | Par | Muestra | Run | BioSample | Pares de lecturas | Tamaño R1 + R2 (ENA) | Equipo : flowcell : carril |
 | :-: | :--- | :--- | :--- | ---: | ---: | :--- |
 | A | Espinar Primaria | `SRR41376980` | `SAMN64450795` | 11,717,354 | 1.78 GB | `A00126 : HLGGLDSX3 : 2` |
-| A | Espinar Secundaria | `SRR41376979` | `SAMN64450796` | 10,641,928 | 1.62 GB | (verificar en Fase 0) |
+| A | Espinar Secundaria | `SRR41376979` | `SAMN64450796` | 10,641,928 | 1.62 GB | `A00126 : HLGGLDSX3 : 2` |
 | B | Bahía Interior | `SRR41599513` | `SAMN64725064` | 5,643,902 | 0.82 GB | `A01940 : HT3V3DSX3 : 3` |
-| B | Captación Chimu | `SRR41599514` | `SAMN64725063` | 5,863,208 | 0.85 GB | (verificar en Fase 0) |
+| B | Captación Chimu | `SRR41599514` | `SAMN64725063` | 5,863,208 | 0.85 GB | `A01940 : HT3V3DSX3 : 3` |
 
 * **Total a descargar:** ~5.1 GB comprimidos.
 * **Efecto de lote documentado con datos públicos:** los encabezados de las lecturas muestran **equipos NovaSeq y flowcells distintos** para Espinar y para el lago. Por eso el diseño compara **dentro de cada par** y entre pares solo de forma descriptiva.
+* **Chequeo preliminar (dic. 2026, primeras ~54 000 lecturas de cada uno de los 8 FASTQ, R1 y R2):** las dos muestras de cada par comparten equipo, flowcell y carril (Espinar: `A00126:251:HLGGLDSX3:2`; lago: `A01940:43:HT3V3DSX3:3`), es decir, se multiplexaron en la misma corrida. Esto refuerza la comparación dentro de cada par. El conteo sobre los archivos completos se hace en Fase 0 (notebook 00).
 * **Metadatos públicos disponibles:**
   * Espinar: fecha 2024-01-17, coordenadas, pH (8.43 / 7.67), 4 estaciones por laguna, kit PureLink Microbiome.
   * Lago: 5 puntos por sitio, 0.15–0.20 m de profundidad, 100 mL filtrados, membrana de 0.2 µm, ADN 41.5 / 22.3 ng/µL (A260/280 1.72 / 1.57). La fecha y las coordenadas son contradictorias entre fuentes y se declaran como limitación.
@@ -220,8 +221,8 @@ MobiRes-Puno/                          # GitHub
 - [ ] Crear repo `MobiRes-Puno` y carpeta `MobiRes_Data` en Drive; cuentas en Galaxy Europe y Zenodo.
 - [ ] Descargar los 8 FASTQ desde ENA y verificar MD5 (sección 5.1).
 - [ ] **Verificar lotes y "concatenate":** contar combinaciones equipo:flowcell:carril en cada archivo (sección 5.1). Si Espinar contiene varias flowcells o carriles, documentarlo. No crea réplicas, pero se reporta.
-- [ ] Transcribir los **Anexos 2 y 3** de la tesis UCSM a `config/ucsm_args_anexos.csv` (gen, clase, mecanismo, `contig_coverage_breadth`, `contig_percent_id`, sitio).
-- [ ] Completar `samples.csv` solo con metadatos públicos, marcando "no disponible" donde corresponda.
+- [x] Transcribir los **Anexos 2 y 3** de la tesis UCSM a `config/ucsm_args_anexos.csv` (gen, clase, mecanismo, `contig_coverage_breadth`, `contig_percent_id`, sitio).
+- [x] Completar `samples.csv` solo con metadatos públicos, marcando "no disponible" donde corresponda.
 - [ ] Reunir en Zotero las fuentes de contexto de la sección 2.2.
 - [ ] *(Opcional, no bloqueante)* Enviar un correo corto de cortesía al laboratorio depositante y a los asesores informando del reanálisis.
 
@@ -434,7 +435,7 @@ Usar el extractor reanudable del roadmap v2 (sección 5.2): ordena por longitud,
 ## 8. Checklist de proyecto terminado
 **Núcleo**
 - [ ] 8 FASTQ descargados con MD5 verificado y tabla de lotes.
-- [ ] `ucsm_args_anexos.csv` transcrito.
+- [x] `ucsm_args_anexos.csv` transcrito.
 - [ ] MultiQC + resistoma por lecturas (ARGs, MRGs, *intI1*) normalizado.
 - [ ] Ensamblajes con estadísticas; catálogo de plásmidos, virus e integrones.
 - [ ] Tabla maestra con contexto de cada ARG/MRG; fracción móvil por muestra; co-localización.

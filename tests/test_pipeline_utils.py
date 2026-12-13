@@ -10,7 +10,9 @@ import nbformat
 import pandas as pd
 
 from src.compare_tools import (
+    audit_ucsm_reported,
     normalize_drug_class,
+    summarize_ucsm_audit,
     paired_descriptive_fold_change,
     pairwise_jaccard,
     upset_membership_table,
@@ -223,6 +225,22 @@ def test_compare_tools_and_ucsm_validation() -> None:
     fc = paired_descriptive_fold_change(abund, value_col="copies_per_16s")
     assert round(fc.iloc[0]["pairA_log2fc_sec_vs_prim"], 2) == -1.0
     assert round(fc.iloc[0]["pairB_log2fc_chimu_vs_bahia"], 2) == -1.0
+
+
+def test_ucsm_annex_preaudit() -> None:
+    ucsm = pd.read_csv(REPO_ROOT / "config" / "ucsm_args_anexos.csv")
+    counts = ucsm.groupby("site").size().to_dict()
+    assert counts == {"bahia_interior": 32, "captacion_chimu": 39}
+
+    audited = audit_ucsm_reported(ucsm)
+    summary = summarize_ucsm_audit(audited).set_index("site")
+    # Conteos de la tesis: 28 ARGs con valores en Bahia y 35 en Chimu
+    assert summary.loc["bahia_interior", "n_con_metricas"] == 28
+    assert summary.loc["captacion_chimu", "n_con_metricas"] == 35
+    assert summary.loc["total", "n_args_anexo"] == 71
+    # Ningun ARG reportado alcanza amplitud >= 80%
+    assert summary.loc["total", "n_cumple_estricto"] == 0
+    assert set(audited.loc[~audited["has_metrics"], "breadth_bin"]) == {"sin_metricas"}
 
 
 def test_esm_token_batches_and_notebooks_valid() -> None:
