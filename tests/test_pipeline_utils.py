@@ -19,6 +19,7 @@ from src.compare_tools import (
     validate_ucsm_reproduction,
 )
 from src.esm_extractor import token_batches
+from src.reads_resistome import fastp_summary, summarize_diamond_hits
 from src.master_table import (
     build_sample_master_table,
     compute_mobile_fraction,
@@ -241,6 +242,47 @@ def test_ucsm_annex_preaudit() -> None:
     # Ningun ARG reportado alcanza amplitud >= 80%
     assert summary.loc["total", "n_cumple_estricto"] == 0
     assert set(audited.loc[~audited["has_metrics"], "breadth_bin"]) == {"sin_metricas"}
+
+
+def test_reads_resistome_summaries(tmp_path: Path) -> None:
+    fp = tmp_path / "SRR41599513_fastp.json"
+    fp.write_text(
+        json.dumps(
+            {
+                "summary": {
+                    "before_filtering": {"total_reads": 1000, "q30_rate": 0.9, "gc_content": 0.5},
+                    "after_filtering": {"total_reads": 900, "q30_rate": 0.95, "gc_content": 0.51, "read1_mean_length": 140},
+                },
+                "duplication": {"rate": 0.1},
+                "insert_size": {"peak": 180},
+            }
+        ),
+        encoding="utf-8",
+    )
+    s = fastp_summary(fp, "SRR41599513")
+    assert s["read_pairs_after"] == 450
+    assert s["pct_retained"] == 90.0
+    assert s["q30_after_pct"] == 95.0
+
+    tsv = tmp_path / "bacmet.tsv"
+    tsv.write_text(
+        "\n".join(
+            [
+                "r1\tBAC0001|abeM|tr|Q5FAM9|X\t95\t40\t1e-10\t80",
+                "r1\tBAC0002|copA|sp|P1|Y\t90\t40\t1e-9\t70",  # mismo fragmento: solo cuenta el mejor hit
+                "r2\tBAC0002|copA|sp|P1|Y\t85\t30\t1e-8\t60",
+                "r3\tBAC0002|copA|sp|P1|Y\t70\t40\t1e-8\t60",  # identidad < 80
+                "r4\tBAC0002|copA|sp|P1|Y\t99\t20\t1e-5\t40",  # alineamiento < 25 aa
+                "r5\tsp|Q79JW0|INTI1_ECOLX\t100\t45\t1e-20\t90",
+            ]
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    table = summarize_diamond_hits(tsv, "SRR41599513", read_pairs=1_000_000).set_index("gene")
+    assert table.loc["abeM", "reads"] == 1
+    assert table.loc["copA", "reads"] == 1
+    assert table.loc["Q79JW0", "reads_per_million_pairs"] == 1.0
 
 
 def test_esm_token_batches_and_notebooks_valid() -> None:
