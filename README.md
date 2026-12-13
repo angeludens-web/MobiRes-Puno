@@ -58,6 +58,8 @@ MobiRes-Puno/
 │   ├── subsample.sh                    # Submuestreo pareado con seqtk (10, 25, 50, 75% x 3 semillas)
 │   ├── master_table.py                 # Integración AMRFinderPlus + BacMet + geNomad + CheckV + MOB-suite + IntegronFinder
 │   ├── compare_tools.py                # Concordancia RGI / AMRFinderPlus / ARGs-OAP + validación UCSM
+│   ├── reads_resistome.py              # Resumen fastp y MRGs / intI1 por lecturas (DIAMOND) — Fase 1
+│   ├── mobilome_summary.py             # N50, % mapeo y conteos de plásmidos / virus / integrones — Fase 2
 │   └── esm_extractor.py                # Extractor reanudable ESM-2 (Fase 5, opcional)
 ├── tests/
 │   └── test_pipeline_utils.py          # Pruebas unitarias de scripts locales

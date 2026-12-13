@@ -20,6 +20,7 @@ from src.compare_tools import (
 )
 from src.esm_extractor import token_batches
 from src.reads_resistome import fastp_summary, summarize_diamond_hits
+from src.mobilome_summary import assembly_stats, mobilome_counts, parse_flagstat
 from src.master_table import (
     build_sample_master_table,
     compute_mobile_fraction,
@@ -283,6 +284,54 @@ def test_reads_resistome_summaries(tmp_path: Path) -> None:
     assert table.loc["abeM", "reads"] == 1
     assert table.loc["copA", "reads"] == 1
     assert table.loc["Q79JW0", "reads_per_million_pairs"] == 1.0
+
+
+def test_mobilome_phase2_summaries(tmp_path: Path) -> None:
+    def tsv(path: Path, rows: list) -> None:
+        path.write_text("\n".join("\t".join(r) for r in rows) + "\n", encoding="utf-8")
+
+    fasta = tmp_path / "contigs_S1.fna"
+    fasta.write_text(
+        "\n".join([">k141_1 len=600", "A" * 600, ">k141_2", "C" * 700, "C" * 800, ">k141_3", "T" * 12000]) + "\n",
+        encoding="utf-8",
+    )
+    stats = assembly_stats(fasta, "S1")
+    assert stats["n_contigs"] == 3 and stats["total_bp"] == 14100
+    assert stats["n50"] == 12000 and stats["n_contigs_ge_1kb"] == 2 and stats["n_contigs_ge_10kb"] == 1
+
+    flag = tmp_path / "S1.flagstat.txt"
+    flag.write_text(
+        "\n".join(["200 + 0 in total", "150 + 0 mapped (75.00% : N/A)", "140 + 0 primary mapped (73.68% : N/A)"]),
+        encoding="utf-8",
+    )
+    assert parse_flagstat(flag) == 73.68
+
+    mob = tmp_path / "mob"
+    summ = mob / "genomad_S1" / "contigs_S1_summary"
+    summ.mkdir(parents=True)
+    tsv(summ / "contigs_S1_plasmid_summary.tsv", [["seq_name", "plasmid_score"], ["k141_1", "0.9"], ["k141_2", "0.8"]])
+    tsv(summ / "contigs_S1_virus_summary.tsv", [["seq_name", "virus_score"], ["k141_3", "0.9"], ["k141_4|provirus_10_900", "0.8"]])
+    (mob / "checkv_S1").mkdir()
+    tsv(mob / "checkv_S1" / "quality_summary.tsv", [["contig_id", "checkv_quality"], ["k141_3", "Medium-quality"], ["k141_4", "Low-quality"]])
+    tsv(mob / "mobtyper_S1.tsv", [["sample_id", "predicted_mobility"], ["k141_1", "mobilizable"], ["k141_2", "non-mobilizable"]])
+    idir = mob / "integrons_S1" / "chunk_1" / "Results_Integron_Finder_part_1"
+    idir.mkdir(parents=True)
+    tsv(
+        idir / "part_1.integrons",
+        [
+            ["# comentario"],
+            ["ID_integron", "ID_replicon", "element", "type"],
+            ["integron_01", "k141_2", "intI", "complete"],
+            ["integron_01", "k141_2", "attC_1", "complete"],
+            ["integron_01", "k141_5", "attC_1", "CALIN"],
+        ],
+    )
+    row = mobilome_counts("S1", mob)
+    assert row["n_plasmid_contigs"] == 2 and row["n_virus_contigs"] == 1 and row["n_provirus"] == 1
+    assert row["n_checkv_medium_or_better"] == 1
+    assert row["n_mob_mobilizable"] == 1 and row["n_mob_conjugative"] == 0
+    assert row["n_integron_complete"] == 1 and row["n_integron_CALIN"] == 1
+    assert row["n_contigs_with_integron"] == 2
 
 
 def test_esm_token_batches_and_notebooks_valid() -> None:

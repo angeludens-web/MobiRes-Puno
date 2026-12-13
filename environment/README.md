@@ -9,7 +9,7 @@ Siguiendo el diseño del roadmap v3 (sección 3.2), cada grupo de herramientas s
 | `local_analysis.yml` | Tablas, validación metodológica, figuras, pruebas | Laptop local o Colab CPU |
 | `qc_reads.yml` | `fastp`, `fastqc`, `multiqc`, `seqtk`, `pigz` | Colab CPU |
 | `resistome_reads.yml` | `args_oap` v3, `rgi` (bwt/main + KMA), `diamond` | Colab CPU (alta RAM) / Galaxy |
-| `assembly_mobilome.yml` | `megahit`, `prodigal`, `genomad`, `checkv`, `integron_finder`, `mob_suite` | Colab CPU / Galaxy Europe |
+| `assembly_mobilome.yml` | `megahit`, `minimap2`, `samtools`, `seqkit`, `prodigal`, `genomad`, `checkv`, `integron_finder`, `mob_suite` (en Colab: un entorno por herramienta) | Colab CPU alta RAM (Galaxy como alternativa) |
 | `amr_annotation.yml` | `ncbi-amrfinderplus`, `diamond`, `hmmer`, `mmseqs2` | Colab CPU |
 
 ## Registro de versiones de herramientas y bases de datos (completar al ejecutar)
@@ -21,7 +21,7 @@ Siguiendo el diseño del roadmap v3 (sección 3.2), cada grupo de herramientas s
 | RGI + CARD (actual) | _pendiente_ | _YYYY-MM-DD_ | Fase 1 / 4 |
 | CARD 3.2.6 (archivada) | `3.2.6` | _YYYY-MM-DD_ | Fase 4 (reproducción UCSM) |
 | BacMet2 (EXP) | _pendiente_ | _YYYY-MM-DD_ | Fase 1 / 3 |
-| MEGAHIT (Galaxy Europe) | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
+| MEGAHIT (Colab; Galaxy alternativa) | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
 | Kraken2 + Bracken (Galaxy Europe) | _pendiente_ | _YYYY-MM-DD_ | Fase 1 / 2 |
 | Prodigal | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
 | geNomad + geNomad DB | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |

@@ -12,3 +12,4 @@ dependencies:
   - mob_suite
   - samtools
   - minimap2
+  - seqkit

@@ -236,7 +236,7 @@ MobiRes-Puno/                          # GitHub
 - [ ] **Hitos:** heatmap de clases de ARGs y MRGs por muestra; tabla de *intI1* normalizado.
 
 ### Fase 2 (Semanas 3–4): Ensamblaje y mobiloma
-- [ ] MEGAHIT por muestra (`--min-contig-len 500`) en Galaxy; reportar N50, nº de contigs ≥ 1 kb y % de lecturas que mapean de vuelta.
+- [ ] MEGAHIT por muestra (`--min-contig-len 500`) en Colab (notebook 02; Galaxy como alternativa); reportar N50, nº de contigs ≥ 1 kb y % de lecturas que mapean de vuelta (minimap2 + samtools → `ensamblaje_resumen.csv`).
 - [ ] `Prodigal -p meta` → `.faa`, `.fna`, `.gff`.
 - [ ] **geNomad** `end-to-end`: plásmidos, virus (incluye provirus) y cromosoma.
 - [ ] **CheckV** sobre los contigs virales: conservar los de calidad media o superior para el análisis de fagos (el resto se reporta aparte).
