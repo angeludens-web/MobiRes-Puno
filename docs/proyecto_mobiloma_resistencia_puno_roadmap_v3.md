@@ -58,7 +58,7 @@ Verificado en NCBI y ENA (diciembre 2026). Los FASTQ se descargan **directo de E
 
 * **Total a descargar:** ~5.1 GB comprimidos.
 * **Efecto de lote documentado con datos públicos:** los encabezados de las lecturas muestran **equipos NovaSeq y flowcells distintos** para Espinar y para el lago. Por eso el diseño compara **dentro de cada par** y entre pares solo de forma descriptiva.
-* **Chequeo preliminar (dic. 2026, primeras ~54 000 lecturas de cada uno de los 8 FASTQ, R1 y R2):** las dos muestras de cada par comparten equipo, flowcell y carril (Espinar: `A00126:251:HLGGLDSX3:2`; lago: `A01940:43:HT3V3DSX3:3`), es decir, se multiplexaron en la misma corrida. Esto refuerza la comparación dentro de cada par. El conteo sobre los archivos completos se hace en Fase 0 (notebook 00).
+* **Lotes verificados (dic. 2026, todas las lecturas R1 de cada run, notebook 00):** cada archivo contiene una sola combinación equipo:flowcell:carril y las dos muestras de cada par la comparten (Espinar: `A00126:HLGGLDSX3:2`, 11 717 354 y 10 641 928 lecturas; lago: `A01940:HT3V3DSX3:3`, 5 643 902 y 5 863 208). Se multiplexaron en la misma corrida dentro de cada par, lo que refuerza la comparación dentro del par; el "concatenate" no mezcla flowcells ni carriles.
 * **Metadatos públicos disponibles:**
   * Espinar: fecha 2024-01-17, coordenadas, pH (8.43 / 7.67), 4 estaciones por laguna, kit PureLink Microbiome.
   * Lago: 5 puntos por sitio, 0.15–0.20 m de profundidad, 100 mL filtrados, membrana de 0.2 µm, ADN 41.5 / 22.3 ng/µL (A260/280 1.72 / 1.57). La fecha y las coordenadas son contradictorias entre fuentes y se declaran como limitación.
@@ -220,7 +220,7 @@ MobiRes-Puno/                          # GitHub
 ### Fase 0 (Semana 1): Preparación y verificación
 - [ ] Crear repo `MobiRes-Puno` y carpeta `MobiRes_Data` en Drive; cuentas en Galaxy Europe y Zenodo.
 - [ ] Descargar los 8 FASTQ desde ENA y verificar MD5 (sección 5.1).
-- [ ] **Verificar lotes y "concatenate":** contar combinaciones equipo:flowcell:carril en cada archivo (sección 5.1). Si Espinar contiene varias flowcells o carriles, documentarlo. No crea réplicas, pero se reporta.
+- [x] **Verificar lotes y "concatenate":** contar combinaciones equipo:flowcell:carril en cada archivo (sección 5.1). Si Espinar contiene varias flowcells o carriles, documentarlo. No crea réplicas, pero se reporta.
 - [x] Transcribir los **Anexos 2 y 3** de la tesis UCSM a `config/ucsm_args_anexos.csv` (gen, clase, mecanismo, `contig_coverage_breadth`, `contig_percent_id`, sitio).
 - [x] Completar `samples.csv` solo con metadatos públicos, marcando "no disponible" donde corresponda.
 - [ ] Reunir en Zotero las fuentes de contexto de la sección 2.2.
