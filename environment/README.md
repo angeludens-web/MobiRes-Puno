@@ -21,12 +21,12 @@ Siguiendo el diseño del roadmap v3 (sección 3.2), cada grupo de herramientas s
 | RGI + CARD (actual) | RGI `6.0.8` + CARD `4.0.2` (bwt con KMA) | 2026-12-13 | Fase 1 / 4 |
 | CARD 3.2.6 (archivada) | `3.2.6` | _YYYY-MM-DD_ | Fase 4 (reproducción UCSM) |
 | BacMet2 (EXP) | EXP, 753 secuencias; DIAMOND `2.2.9`; IntI1 UniProt Q79JW0 | 2026-12-13 | Fase 1 / 3 |
-| MEGAHIT (Colab; Galaxy alternativa) | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
+| MEGAHIT (Colab; Galaxy alternativa) | MEGAHIT `1.2.9`; mapeo de vuelta con minimap2 `2.31` + samtools `1.25`; seqkit `2.14.0` | 2026-12-13 | Fase 2 (Colab, micromamba `env_asm`) |
 | Kraken2 + Bracken (Galaxy Europe) | _pendiente_ | _YYYY-MM-DD_ | Fase 1 / 2 |
-| Prodigal | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
-| geNomad + geNomad DB | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
-| CheckV + CheckV DB | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
-| MOB-suite | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
-| IntegronFinder | _pendiente_ | _YYYY-MM-DD_ | Fase 2 |
+| Prodigal | `2.6.3` (`-p meta`) | 2026-12-13 | Fase 2 |
+| geNomad + geNomad DB | geNomad `1.7.6` (con `keras<3`) + DB `1.7` | 2026-12-13 | Fase 2 |
+| CheckV + CheckV DB | CheckV `0.7.0` + DB `checkv-db-v1.5` | 2026-12-13 | Fase 2 |
+| MOB-suite | `3.1.9` (`mob_typer`) | 2026-12-14 | Fase 2 |
+| IntegronFinder | `2.0.6` (`--linear --local-max`) | 2026-12-14 | Fase 2 |
 | AMRFinderPlus + DB | _pendiente_ | _YYYY-MM-DD_ | Fase 3 / 4 |
 | Pfam / ESM-2 / ESMFold (opcional) | _pendiente_ | _YYYY-MM-DD_ | Fase 5 |

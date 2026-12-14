@@ -1,0 +1,5 @@
+sample,genomad_ok,n_plasmid_contigs,n_virus_contigs,n_provirus,n_checkv_evaluated,n_checkv_medium_or_better,n_checkv_complete_or_high,n_mob_conjugative,n_mob_mobilizable,n_mob_non_mobilizable,n_integron_complete,n_integron_CALIN,n_integron_In0,n_contigs_with_integron
+SRR41376980,True,699,3625,0,3625,3,0,0,0,699,4,56,4,63
+SRR41376979,True,425,554,8,562,7,1,0,4,421,0,17,0,17
+SRR41599513,True,30,8018,0,8018,10,1,0,0,30,0,31,0,31
+SRR41599514,True,19,3008,0,3008,0,0,0,0,19,0,15,1,16

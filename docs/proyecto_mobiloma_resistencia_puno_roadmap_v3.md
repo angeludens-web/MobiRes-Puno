@@ -236,12 +236,12 @@ MobiRes-Puno/                          # GitHub
 - [ ] **Hitos:** heatmap de clases de ARGs y MRGs por muestra; tabla de *intI1* normalizado.
 
 ### Fase 2 (Semanas 3–4): Ensamblaje y mobiloma
-- [ ] MEGAHIT por muestra (`--min-contig-len 500`) en Colab (notebook 02; Galaxy como alternativa); reportar N50, nº de contigs ≥ 1 kb y % de lecturas que mapean de vuelta (minimap2 + samtools → `ensamblaje_resumen.csv`).
-- [ ] `Prodigal -p meta` → `.faa`, `.fna`, `.gff`.
-- [ ] **geNomad** `end-to-end`: plásmidos, virus (incluye provirus) y cromosoma.
-- [ ] **CheckV** sobre los contigs virales: conservar los de calidad media o superior para el análisis de fagos (el resto se reporta aparte).
-- [ ] **MOB-suite** `mob_typer` sobre los plásmidos: tipo de relaxasa (MOB), replicón (Inc) y movilidad predicha (conjugativo / movilizable / no movilizable).
-- [ ] **IntegronFinder** (`--linear --local-max`) sobre todos los contigs: integrones completos, CALIN e *In0*, y sus casetes.
+- [x] MEGAHIT por muestra (`--min-contig-len 500`) en Colab (notebook 02; Galaxy como alternativa); reportar N50, nº de contigs ≥ 1 kb y % de lecturas que mapean de vuelta (minimap2 + samtools → `ensamblaje_resumen.csv`).
+- [x] `Prodigal -p meta` → `.faa`, `.fna`, `.gff`.
+- [x] **geNomad** `end-to-end`: plásmidos, virus (incluye provirus) y cromosoma.
+- [x] **CheckV** sobre los contigs virales: conservar los de calidad media o superior para el análisis de fagos (el resto se reporta aparte).
+- [x] **MOB-suite** `mob_typer` sobre los plásmidos: tipo de relaxasa (MOB), replicón (Inc) y movilidad predicha (conjugativo / movilizable / no movilizable).
+- [x] **IntegronFinder** (`--linear --local-max`) sobre todos los contigs: integrones completos, CALIN e *In0*, y sus casetes.
 - [ ] *(Opcional)* Taxonomía de contigs con Kraken2 para sugerir hospederos de los contigs con ARG.
 - [ ] **Punto de decisión:** si en una muestra hay menos de ~5 contigs móviles con ARG/MRG, es un resultado esperable con lecturas cortas. Se reporta así y el peso del análisis se apoya en la Fase 4.
 

@@ -138,7 +138,10 @@ def mobilome_counts(sample: str, mobilome_dir: Path) -> Dict[str, object]:
 
     frames = []
     for fpath in sorted(glob.glob(str(mobilome_dir / f"integrons_{sample}" / "**" / "*.integrons"), recursive=True)):
-        df = pd.read_csv(fpath, sep="\t", comment="#")
+        try:
+            df = pd.read_csv(fpath, sep="\t", comment="#")
+        except pd.errors.EmptyDataError:  # trozo sin integrones: solo líneas de comentario
+            continue
         if not df.empty and {"ID_replicon", "ID_integron", "type"} <= set(df.columns):
             frames.append(df[["ID_replicon", "ID_integron", "type"]])
     integ = pd.concat(frames, ignore_index=True).drop_duplicates() if frames else pd.DataFrame()
@@ -152,7 +155,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Resumenes de ensamblaje y mobiloma (Fase 2).")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
-    pa = sub.add_parser("assembly", help="N50, contigs >= 1 kb y % de lecturas mapeadas")
+    pa = sub.add_parser("assembly", help="N50, contigs >= 1 kb y %% de lecturas mapeadas")
     pa.add_argument("--asm-dir", type=Path, required=True, help="Carpeta con contigs_<SRR>.fna y <SRR>.flagstat.txt")
     pa.add_argument("--runs", nargs="+", default=DEFAULT_RUNS)
     pa.add_argument("--out", type=Path, required=True)
