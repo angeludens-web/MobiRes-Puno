@@ -1,0 +1,9 @@
+sample,gene_category,total_genes,mobile_genes,mobile_fraction,ci95_low,ci95_high,mobile_genes_strict,mobile_fraction_strict,mobile_fraction_depth,plasmid_genes,viral_genes,integron_genes,n_mobile_contigs_with_gene
+SRR41376979,ARG,24,2,0.0833,0.0,0.2083,2,0.0833,0.0298,2,0,0,2
+SRR41376979,MRG,1031,56,0.0543,0.0407,0.0689,55,0.0533,0.1003,55,1,0,24
+SRR41376980,ARG,64,13,0.2031,0.1094,0.2969,13,0.2031,0.3728,11,0,7,9
+SRR41376980,MRG,669,10,0.0149,0.006,0.0254,9,0.0135,0.0279,8,1,2,10
+SRR41599513,ARG,1,0,0.0,0.0,0.0,0,0.0,0.0,0,0,0,0
+SRR41599513,MRG,316,2,0.0063,0.0,0.0158,2,0.0063,0.0077,2,0,0,1
+SRR41599514,ARG,1,0,0.0,0.0,0.0,0,0.0,0.0,0,0,0,0
+SRR41599514,MRG,481,0,0.0,0.0,0.0,0,0.0,0.0,0,0,0,0

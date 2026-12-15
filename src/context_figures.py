@@ -13,8 +13,9 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import re
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Sequence
 
 import matplotlib
 
@@ -23,6 +24,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from matplotlib.patches import FancyArrow, Patch, Rectangle  # noqa: E402
+from matplotlib.ticker import MaxNLocator  # noqa: E402
 
 from src.master_table import (  # noqa: E402
     CONTEXT_ORDER,
@@ -130,10 +132,19 @@ def plot_contig_maps(
     mobilome_dir: Path,
     out: Path,
     window_bp: int = 20_000,
+    coloc: Optional[pd.DataFrame] = None,
 ) -> Optional[Path]:
-    """Mapas lineales de contigs: CDS de Prodigal en gris, ARG y MRG coloreados y rotulados."""
+    """Mapas lineales de contigs: CDS de Prodigal en gris, ARG y MRG coloreados y rotulados.
+
+    En contigs largos se muestra la ventana de window_bp con mas genes de interes; los genes
+    de un par co-localizado (coloc) pesan mas, para que el par quede siempre a la vista.
+    """
     if contigs.empty:
         return None
+    coloc_keys: Dict[tuple, set] = {}
+    if coloc is not None and not coloc.empty:
+        for r in coloc.itertuples(index=False):
+            coloc_keys.setdefault((r.sample, r.contig), set()).update({str(r.arg_key), str(r.mrg_key)})
     gff_cache: Dict[str, pd.DataFrame] = {}
     fig, axes = plt.subplots(len(contigs), 1, figsize=(10, 1.25 * len(contigs) + 0.9), squeeze=False)
     for ax, (sample, contig) in zip(axes[:, 0], contigs.itertuples(index=False)):
@@ -142,12 +153,9 @@ def plot_contig_maps(
         cds = gff_cache[sample]
         cds = cds[cds["contig"] == contig]
         genes = master[(master["sample"] == sample) & (master["contig"] == contig) & master["gene_category"].isin(["ARG", "MRG"])]
-        # ventana centrada en los genes de interes (contigs largos)
-        g_lo, g_hi = genes["start"].min(), genes["end"].max()
+        g_hi = genes["end"].max()
         length = genes["contig_length"].dropna().iloc[0] if "contig_length" in genes and genes["contig_length"].notna().any() else (cds["end"].max() if not cds.empty else g_hi)
-        mid = (g_lo + g_hi) / 2 if pd.notna(g_lo) else length / 2
-        lo = max(0, mid - window_bp / 2) if length > window_bp else 0
-        hi = min(length, lo + window_bp) if length > window_bp else length
+        lo, hi = _best_window(genes, length, window_bp, coloc_keys.get((sample, contig), set()))
 
         ax.plot([lo, hi], [0, 0], color=TEXT_2, linewidth=1, zorder=1)
         integ = load_integron_spans(sample, mobilome_dir)
@@ -175,11 +183,11 @@ def plot_contig_maps(
             _arrow(ax, r.start, r.end, r.strand, GENE_COLORS[cat])
             if gname:
                 drawn.add((int(r.start), int(r.end)))
-                ax.text((r.start + r.end) / 2, 0.62, gname, ha="center", va="bottom", fontsize=7.5, color=TEXT, rotation=20)
+                _label(ax, r.start, r.end, lo, hi, gname)
         for (s, e), (cat, gname) in key.items():  # hits sin CDS de Prodigal (modo nucleotido)
             if (s, e) not in drawn and s <= hi and e >= lo:
                 _arrow(ax, s, e, "+", GENE_COLORS[cat])
-                ax.text((s + e) / 2, 0.62, gname, ha="center", va="bottom", fontsize=7.5, color=TEXT, rotation=20)
+                _label(ax, s, e, lo, hi, gname)
 
         row = genes.iloc[0]
         ctx = row["context"] if row["context"] in ("plasmid", "virus") else "chromosome/unclassified"
@@ -197,7 +205,7 @@ def plot_contig_maps(
             ax.spines[side].set_visible(False)
         ax.spines["bottom"].set_color(GRID)
         ax.tick_params(axis="x", colors=TEXT_2, labelsize=7.5)
-        ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v / 1000:.0f} kb"))
+        ax.xaxis.set_major_formatter(_kb_formatter(hi - lo))
     handles = [
         Patch(color=GENE_COLORS["ARG"], label="ARG"),
         Patch(color=GENE_COLORS["MRG"], label="MRG (metal/biocida)"),
@@ -212,6 +220,53 @@ def plot_contig_maps(
     return out
 
 
+def _best_window(genes: pd.DataFrame, length: float, window_bp: int, priority_keys: set) -> tuple:
+    """(lo, hi) de la ventana de window_bp que contiene mas genes de interes enteros.
+
+    Cada gen vale 1 y los de priority_keys (par co-localizado) valen 100. Las ventanas
+    candidatas empiezan un poco antes de cada gen; a igual puntuacion, la primera.
+    """
+    if length <= window_bp:
+        return 0.0, float(length)
+    g = genes.dropna(subset=["start", "end"])
+    if g.empty:
+        return 0.0, float(window_bp)
+    lo_g = g[["start", "end"]].min(axis=1).to_numpy(float)
+    hi_g = g[["start", "end"]].max(axis=1).to_numpy(float)
+    keys = g["gene_key"].astype(str).to_numpy() if "gene_key" in g else np.array([""] * len(g))
+    weight = np.where(np.isin(keys, list(priority_keys)), 100.0, 1.0)
+    margin = window_bp * 0.05
+    best_lo, best_score = 0.0, -1.0
+    for start in np.unique(np.clip(lo_g - margin, 0, length - window_bp)):
+        inside = (lo_g >= start) & (hi_g <= start + window_bp)
+        score = weight[inside].sum()
+        if score > best_score:
+            best_lo, best_score = float(start), score
+    return best_lo, best_lo + window_bp
+
+
+def _label(ax: plt.Axes, start: float, end: float, lo: float, hi: float, text: str) -> None:
+    """Rotulo sobre la parte visible del gen; cerca del borde derecho se alinea a la derecha."""
+    a, b = max(min(start, end), lo), min(max(start, end), hi)
+    x = (a + b) / 2
+    ha = "right" if x > hi - (hi - lo) * 0.06 else "center"
+    ax.text(x, 0.62, text, ha=ha, va="bottom", fontsize=7.5, color=TEXT, rotation=20, clip_on=False)
+
+
+def _kb_formatter(span: float) -> matplotlib.ticker.FuncFormatter:
+    """Etiquetas en kb sin redondear marcas intermedias: 17.5 kb no se muestra como 18 kb.
+
+    En ventanas < 10 kb todas llevan un decimal (0.5, 1.0...); en las demas, solo las que lo necesitan.
+    """
+    def fmt(v: float, _: object) -> str:
+        kb = v / 1000
+        if span < 10_000 or abs(kb - round(kb)) > 1e-6:
+            return f"{kb:.1f} kb"
+        return f"{kb:.0f} kb"
+
+    return matplotlib.ticker.FuncFormatter(fmt)
+
+
 def _arrow(ax: plt.Axes, start: float, end: float, strand: str, color: str) -> None:
     length = end - start
     head = min(abs(length) * 0.35, 250)
@@ -224,6 +279,37 @@ def _arrow(ax: plt.Axes, start: float, end: float, strand: str, color: str) -> N
 
 
 # --------------------------------------------------------------------------------------
+def _class_labels(classes: Sequence[str], width: int = 30) -> List[str]:
+    """Etiquetas cortas y unicas para clases de farmaco/metal.
+
+    Las clases de BacMet son listas de compuestos ("Acriflavine [class: Acridine], Ethidium ..."):
+    se muestra el primer compuesto (sin la clase quimica) y cuantos mas hay; si dos etiquetas
+    coinciden se anade el segundo compuesto y, en ultimo caso, un indice.
+    """
+    def parts(c: str) -> List[str]:
+        items = [re.sub(r"\s*\[class:[^\]]*\]?", "", x).strip() for x in re.split(r",\s+(?=[^\[\]]*(?:\[|$))", str(c))]
+        return [x for x in items if x] or [str(c)]
+
+    def short(x: str) -> str:
+        return x if len(x) <= width else x[: width - 1] + "…"
+
+    labels = []
+    for c in classes:
+        ps = parts(c)
+        labels.append(short(ps[0]) + (f" (+{len(ps) - 1})" if len(ps) > 1 else ""))
+    for i, c in enumerate(classes):
+        if labels.count(labels[i]) > 1:
+            ps = parts(c)
+            if len(ps) > 1:
+                labels[i] = f"{short(ps[0])}, {short(ps[1])}" + (f" (+{len(ps) - 2})" if len(ps) > 2 else "")
+    seen: Dict[str, int] = {}
+    out = []
+    for lab in labels:
+        seen[lab] = seen.get(lab, 0) + 1
+        out.append(lab if labels.count(lab) == 1 else f"{lab} #{seen[lab]}")
+    return out
+
+
 def plot_pair_comparison(pairs: pd.DataFrame, out: Path, top: int = 12) -> Optional[Path]:
     """log2 fold-change (sample_2 / sample_1) por clase, un panel por par y categoria."""
     sub = pairs[(pairs["level"] == "class")].copy()
@@ -231,29 +317,39 @@ def plot_pair_comparison(pairs: pd.DataFrame, out: Path, top: int = 12) -> Optio
         return None
     sub["metric"] = sub["log2fc_abund"].where(sub["log2fc_abund"].notna(), sub["log2fc_n_genes"])
     panels = [(p, c) for p in sorted(sub["pair"].unique()) for c in ["ARG", "MRG"] if ((sub["pair"] == p) & (sub["gene_category"] == c)).any()]
-    fig, axes = plt.subplots(1, len(panels), figsize=(4.3 * len(panels), 5), squeeze=False)
-    for ax, (pair, cat) in zip(axes[0], panels):
+    ncol = min(2, len(panels))
+    nrow = int(np.ceil(len(panels) / ncol))
+    fig, axes = plt.subplots(nrow, ncol, figsize=(6.2 * ncol, 3.6 * nrow), squeeze=False)
+    for ax in axes.ravel()[len(panels):]:
+        ax.set_visible(False)
+    for ax, (pair, cat) in zip(axes.ravel(), panels):
         d = sub[(sub["pair"] == pair) & (sub["gene_category"] == cat)].copy()
         d["tot"] = d["n_genes_1"] + d["n_genes_2"]
         d = d.sort_values("tot", ascending=False).head(top).iloc[::-1]
         y = np.arange(len(d))
-        vals = d["metric"].fillna(0).to_numpy()
+        vals = d["metric"].fillna(0).to_numpy(dtype=float)
         colors = np.where(vals >= 0, "#f47230", "#257de0")
         ax.barh(y, vals, color=colors, height=0.6)
         ax.axvline(0, color=TEXT_2, linewidth=0.8)
+        lim = max(1.0, float(np.nanmax(np.abs(vals))) * 1.15) if len(vals) else 1.0
+        ax.set_xlim(-lim, lim)
+        ax.xaxis.set_major_locator(MaxNLocator(nbins=6, symmetric=True, integer=lim >= 3))
         for yi, (v, note) in enumerate(zip(d["metric"], d["note"])):
             if pd.isna(v):
-                ax.text(0.1, yi, note or "sin abundancia", va="center", fontsize=7, color=TEXT_2)
-        ax.set_yticks(y, [str(c)[:28] for c in d["class"]], fontsize=7.5)
+                ax.text(lim * 0.03, yi, note or "sin abundancia", va="center", fontsize=7, color=TEXT_2)
+        ax.set_yticks(y, _class_labels(list(d["class"])), fontsize=7.5)
+        ax.set_ylim(-0.6, len(d) - 0.4)
         l1, l2 = d["label_1"].iloc[0], d["label_2"].iloc[0]
         ax.set_title(f"Par {pair} · {cat}", fontsize=10, color=TEXT, loc="left")
         ax.set_xlabel(f"log2({l2} / {l1})", fontsize=8.5)
+        ax.tick_params(axis="x", labelsize=7.5)
         _style(ax)
         ax.xaxis.grid(True, color=GRID, linewidth=0.6)
         ax.set_axisbelow(True)
-    fig.text(0.5, -0.02, "Fold-change descriptivo de la abundancia (profundidad del contig por millón de pares); n = 1 por sitio, sin inferencia.",
-             ha="center", fontsize=8, color=TEXT_2)
-    fig.tight_layout()
+    fig.tight_layout(h_pad=1.6, w_pad=2.0)
+    fig.text(0.5, 0.0, "Fold-change descriptivo de la abundancia (profundidad del contig por millón de pares); "
+             f"{top} clases con más genes por panel; n = 1 por sitio, sin inferencia.",
+             ha="center", va="top", fontsize=8, color=TEXT_2)
     fig.savefig(out, dpi=200, bbox_inches="tight")
     plt.close(fig)
     return out
@@ -316,7 +412,8 @@ def main() -> None:
     a.out_dir.mkdir(parents=True, exist_ok=True)
     made: List[Optional[Path]] = [
         plot_context_bars(pd.read_csv(r / "context_summary.csv"), samples, a.out_dir / "context_bars.png"),
-        plot_contig_maps(master, select_contigs_for_maps(master, coloc, a.max_contigs), a.annotation_dir, a.mobilome_dir, a.out_dir / "contig_maps.png"),
+        plot_contig_maps(master, select_contigs_for_maps(master, coloc, a.max_contigs), a.annotation_dir, a.mobilome_dir,
+                         a.out_dir / "contig_maps.png", coloc=coloc),
         plot_pair_comparison(pd.read_csv(r / "pair_comparison.csv"), a.out_dir / "pair_comparison.png"),
         plot_gene_element_network(pd.read_csv(r / "gene_element_edges.csv"), samples, a.out_dir / "gene_element_network.png"),
     ]

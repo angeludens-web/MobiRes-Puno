@@ -1,0 +1,6 @@
+Fecha de ejecución: 2026-12-15
+AMRFinderPlus 4.2.7
+AMRFinderPlus DB: 2026-10-29.1
+diamond version 2.2.9
+BacMet2 EXP: 753 secuencias (blastp: id >= 50 %, qcov >= 80 %)
+Co-localización: <= 10 kb; IC bootstrap: 1000 remuestreos de genes (semilla 42)

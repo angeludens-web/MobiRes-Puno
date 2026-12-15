@@ -246,13 +246,13 @@ MobiRes-Puno/                          # GitHub
 - [ ] **Punto de decisión:** si en una muestra hay menos de ~5 contigs móviles con ARG/MRG, es un resultado esperable con lecturas cortas. Se reporta así y el peso del análisis se apoya en la Fase 4.
 
 ### Fase 3 (Semana 5): Tabla maestra y comparación por pares
-- [ ] `AMRFinderPlus` combinado: `amrfinder -p prot.faa -n contigs.fna -g prot.gff -a prodigal --plus`.
-- [ ] `DIAMOND blastp` de las proteínas contra BacMet EXP (identidad ≥ 50%, cobertura ≥ 80%; declarar los umbrales).
-- [ ] `src/master_table.py`: una fila por gen detectado, con contig, contexto (plásmido / virus / provirus / integrón / cromosoma / sin clasificar), movilidad MOB, calidad CheckV, taxonomía del contig y cobertura del contig.
-- [ ] **Fracción móvil por muestra:** ARGs y MRGs en contexto móvil / total. La incertidumbre se estima repitiendo el cálculo sobre los submuestreos de la Fase 4.
-- [ ] **Co-localización ARG–MRG:** contigs que llevan ambos a ≤ 10 kb de distancia.
-- [ ] **Comparación por pares:** Espinar P vs. S, y Bahía vs. Chimu. Se reportan diferencias como *fold-change* descriptivo; entre pares solo comparación cualitativa.
-- [ ] **Figuras:** barras de contexto por muestra, mapas de contigs con genes (estilo `gggenes`) para los casos más relevantes, red gen–elemento–muestra.
+- [x] `AMRFinderPlus` combinado: `amrfinder -p prot.faa -n contigs.fna -g prot.gff -a prodigal --plus`.
+- [x] `DIAMOND blastp` de las proteínas contra BacMet EXP (identidad ≥ 50%, cobertura ≥ 80%; declarar los umbrales).
+- [x] `src/master_table.py`: una fila por gen detectado, con contig, contexto (plásmido / virus / provirus / integrón / cromosoma / sin clasificar), movilidad MOB, calidad CheckV, taxonomía del contig y cobertura del contig.
+- [x] **Fracción móvil por muestra:** ARGs y MRGs en contexto móvil / total. La incertidumbre se estima repitiendo el cálculo sobre los submuestreos de la Fase 4.
+- [x] **Co-localización ARG–MRG:** contigs que llevan ambos a ≤ 10 kb de distancia.
+- [x] **Comparación por pares:** Espinar P vs. S, y Bahía vs. Chimu. Se reportan diferencias como *fold-change* descriptivo; entre pares solo comparación cualitativa.
+- [x] **Figuras:** barras de contexto por muestra, mapas de contigs con genes (estilo `gggenes`) para los casos más relevantes, red gen–elemento–muestra.
 
 ### Fase 4 (Semana 6): Validación metodológica (núcleo)
 - [ ] **Reproducción de la tesis UCSM:**

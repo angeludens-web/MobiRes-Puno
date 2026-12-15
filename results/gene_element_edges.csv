@@ -1,0 +1,73 @@
+sample,gene,gene_category,element,n_genes
+SRR41376979,BAC0750,MRG,plasmid (non-mobilizable),2
+SRR41376979,abeS,MRG,plasmid (non-mobilizable),1
+SRR41376979,adeE,MRG,plasmid (non-mobilizable),1
+SRR41376979,arsA,MRG,plasmid (non-mobilizable),1
+SRR41376979,arsB,MRG,plasmid (non-mobilizable),1
+SRR41376979,arsC,MRG,plasmid (non-mobilizable),2
+SRR41376979,arsD,MRG,plasmid (non-mobilizable),1
+SRR41376979,arsH,MRG,plasmid (non-mobilizable),5
+SRR41376979,arsR,MRG,plasmid (non-mobilizable),1
+SRR41376979,chrA,MRG,plasmid (non-mobilizable),1
+SRR41376979,copA,MRG,plasmid (non-mobilizable),1
+SRR41376979,copC,MRG,plasmid (non-mobilizable),2
+SRR41376979,copF,MRG,plasmid (non-mobilizable),1
+SRR41376979,copG,MRG,plasmid (non-mobilizable),1
+SRR41376979,copR,MRG,plasmid (non-mobilizable),3
+SRR41376979,copS,MRG,plasmid (non-mobilizable),1
+SRR41376979,cueA,MRG,plasmid (non-mobilizable),1
+SRR41376979,cusA/ybdE,MRG,plasmid (non-mobilizable),3
+SRR41376979,czcA,MRG,plasmid (non-mobilizable),2
+SRR41376979,czcB,MRG,plasmid (non-mobilizable),1
+SRR41376979,czcC,MRG,plasmid (non-mobilizable),2
+SRR41376979,czcP,MRG,plasmid (non-mobilizable),1
+SRR41376979,czcR,MRG,plasmid (non-mobilizable),1
+SRR41376979,dmeF,MRG,plasmid (non-mobilizable),1
+SRR41376979,eefA,MRG,plasmid (non-mobilizable),1
+SRR41376979,lnu(I),ARG,plasmid (non-mobilizable),1
+SRR41376979,merR,MRG,plasmid (non-mobilizable),1
+SRR41376979,merT-P,MRG,plasmid (non-mobilizable),1
+SRR41376979,mexI,MRG,plasmid (non-mobilizable),2
+SRR41376979,mntP/yebN,MRG,plasmid (non-mobilizable),1
+SRR41376979,nccA,MRG,plasmid (non-mobilizable),1
+SRR41376979,ncrA,MRG,plasmid (non-mobilizable),1
+SRR41376979,nczA,MRG,plasmid (non-mobilizable),2
+SRR41376979,pbrA,MRG,plasmid (non-mobilizable),1
+SRR41376979,pbrT,MRG,plasmid (non-mobilizable),1
+SRR41376979,phoB,MRG,provirus,1
+SRR41376979,qnrB19,ARG,plasmid (mobilizable),1
+SRR41376979,silP,MRG,plasmid (non-mobilizable),2
+SRR41376979,smrA,MRG,plasmid (non-mobilizable),1
+SRR41376979,soxR,MRG,plasmid (non-mobilizable),1
+SRR41376979,zntA/yhhO,MRG,plasmid (non-mobilizable),2
+SRR41376980,BAC0744,MRG,virus,1
+SRR41376980,BAC0750,MRG,plasmid (non-mobilizable),1
+SRR41376980,aac(6')-Ib-cr5,ARG,integron,1
+SRR41376980,aac(6')-Ib-cr5,ARG,plasmid (non-mobilizable),1
+SRR41376980,aadA1,ARG,integron,1
+SRR41376980,aadA1,ARG,plasmid (non-mobilizable),1
+SRR41376980,aadA7,ARG,integron,1
+SRR41376980,abeS,MRG,plasmid (non-mobilizable),1
+SRR41376980,aph(3'')-Ib,ARG,plasmid (non-mobilizable),1
+SRR41376980,bla,ARG,plasmid (non-mobilizable),1
+SRR41376980,blaOXA-2,ARG,integron,1
+SRR41376980,blaOXA-796,ARG,integron,1
+SRR41376980,blaOXA-796,ARG,plasmid (non-mobilizable),1
+SRR41376980,blaPAU,ARG,plasmid (non-mobilizable),1
+SRR41376980,copG,MRG,plasmid (non-mobilizable),1
+SRR41376980,cueA,MRG,plasmid (non-mobilizable),1
+SRR41376980,ere(B),ARG,plasmid (non-mobilizable),1
+SRR41376980,erm(F),ARG,plasmid (non-mobilizable),1
+SRR41376980,lnu(F),ARG,integron,1
+SRR41376980,lnu(F),ARG,plasmid (non-mobilizable),1
+SRR41376980,lnu(I),ARG,plasmid (non-mobilizable),1
+SRR41376980,qac,MRG,plasmid (non-mobilizable),1
+SRR41376980,qacEdelta1,MRG,integron,1
+SRR41376980,qacEdelta1,MRG,plasmid (non-mobilizable),1
+SRR41376980,qacG2,MRG,integron,1
+SRR41376980,sul1,ARG,integron,1
+SRR41376980,sul1,ARG,plasmid (non-mobilizable),1
+SRR41376980,terD,MRG,plasmid (non-mobilizable),1
+SRR41376980,terE,MRG,plasmid (non-mobilizable),1
+SRR41599513,pbrA,MRG,plasmid (non-mobilizable),1
+SRR41599513,pbrR,MRG,plasmid (non-mobilizable),1

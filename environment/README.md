@@ -28,5 +28,5 @@ Siguiendo el diseño del roadmap v3 (sección 3.2), cada grupo de herramientas s
 | CheckV + CheckV DB | CheckV `0.7.0` + DB `checkv-db-v1.5` | 2026-12-13 | Fase 2 |
 | MOB-suite | `3.1.9` (`mob_typer`) | 2026-12-14 | Fase 2 |
 | IntegronFinder | `2.0.6` (`--linear --local-max`) | 2026-12-14 | Fase 2 |
-| AMRFinderPlus + DB | _pendiente_ | _YYYY-MM-DD_ | Fase 3 / 4 |
+| AMRFinderPlus + DB | AMRFinderPlus `4.2.7` + DB `2026-10-29.1` (`--plus`, `-a prodigal`); BacMet EXP por `DIAMOND blastp` 2.2.9 (id ≥ 50 %, qcov ≥ 80 %); co-localización ≤ 10 kb; bootstrap 1000 (semilla 42) | 2026-12-14 | Fase 3 (Colab, `env_amr`) / 4 |
 | Pfam / ESM-2 / ESMFold (opcional) | _pendiente_ | _YYYY-MM-DD_ | Fase 5 |

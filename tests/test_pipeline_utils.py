@@ -28,6 +28,7 @@ from src.master_table import (
     compute_pair_comparison,
     find_arg_mrg_colocalizations,
     gene_element_edges,
+    load_bacmet,
     load_bacmet_mapping,
 )
 from src.verify_ena_fastqs import (
@@ -451,6 +452,8 @@ def test_master_table_phase3_contexts_dedup_and_pairs(tmp_path: Path) -> None:
     pairs = set(zip(coloc["arg_gene"], coloc["mrg_gene"]))
     assert ("blaTEM-1", "copA") in pairs and ("blaTEM-1", "qacEdelta1") in pairs
     assert ("tet(A)", "emrE") not in pairs  # misma proteina: no es co-localizacion
+    # un gen dual no forma pares con ningun otro gen (p. ej. oqxA/oqxB de un mismo operon)
+    assert not ({"tet(A)"} & set(coloc["arg_gene"])) and not ({"emrE"} & set(coloc["mrg_gene"]))
     assert coloc.set_index(["arg_gene", "mrg_gene"]).loc[("blaTEM-1", "copA"), "distance_bp"] == 2500.0
 
     m2 = build_sample_master_table(s2, ann, mob, read_pairs=4_000_000)
@@ -490,3 +493,15 @@ def test_bacmet_mapping_and_context_figures(tmp_path: Path) -> None:
     assert cf.plot_contig_maps(master, sel, ann, mob, out / "b.png").exists()
     assert cf.plot_pair_comparison(compute_pair_comparison(master, samples), out / "c.png").exists()
     assert cf.plot_gene_element_network(gene_element_edges(master), samples, out / "d.png").exists()
+
+
+def test_bacmet_unnamed_entries_use_bacmet_id(tmp_path: Path) -> None:
+    # BacMet sin nombre de gen: BAC0750|tr|Q7X4G1|... -> el gen es BAC0750, no "tr"
+    (tmp_path / "bacmet_S1.tsv").write_text(
+        "S1_k141_1_1\tBAC0750|tr|Q7X4G1|Q7X4G1_XANEU\t83.0\t241\t100\t51.3\t1e-50\t444\n"
+        "S1_k141_2_1\tBAC0001|abeM|tr|Q5FAM9|x\t90.0\t300\t95\t90.0\t1e-60\t500\n",
+        encoding="utf-8",
+    )
+    bac = load_bacmet("S1", tmp_path).set_index("protein_id")
+    assert bac.loc["S1_k141_1_1", "gene"] == "BAC0750"
+    assert bac.loc["S1_k141_2_1", "gene"] == "abeM"

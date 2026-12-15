@@ -436,10 +436,12 @@ def load_bacmet(
     if bac.empty:
         return pd.DataFrame(columns=GENE_COLS)
 
-    # Cabecera BacMet: BAC0001|abeM|tr|Q5FAM9|... -> gen = abeM; compuestos desde el mapping
+    # Cabecera BacMet: BAC0001|abeM|tr|Q5FAM9|... -> gen = abeM; compuestos desde el mapping.
+    # Las entradas sin nombre de gen traen BAC0750|tr|Q7X4G1|...: el 2.º campo es la etiqueta
+    # de UniProt (tr/sp), no un gen, y se usa el ID de BacMet como nombre
     parts = bac["hit"].astype(str).str.split("|")
     bac_ids = parts.str[0]
-    genes = parts.map(lambda p: p[1] if len(p) > 1 else p[0])
+    genes = parts.map(lambda p: p[1] if len(p) > 1 and p[1] not in ("tr", "sp") else p[0])
     mapping = mapping or {}
     classes = bac_ids.map(lambda i: mapping.get(i, "metal/biocide"))
 
@@ -714,8 +716,11 @@ def find_arg_mrg_colocalizations(master_df: pd.DataFrame, max_distance_bp: int =
     for c in ["gene_key", "mob_predicted_mobility", "contig_length", "contig_coverage", "in_integron_contig"]:
         if c not in m.columns:
             m[c] = pd.NA if c != "gene_key" else m.get("protein_id", m.index.astype(str))
-    args_df = m[m["gene_category"] == "ARG"]
-    mrgs_df = m[m["gene_category"] == "MRG"]
+    # Los genes duales (ARG por AMRFinderPlus y MRG por BacMet, p. ej. bombas de eflujo como
+    # oqxA/oqxB) no cuentan: un operon de eflujo no es una co-localizacion ARG-MRG
+    not_dual = ~m["dual_arg_mrg"].fillna(False).astype(bool) if "dual_arg_mrg" in m.columns else True
+    args_df = m[(m["gene_category"] == "ARG") & not_dual]
+    mrgs_df = m[(m["gene_category"] == "MRG") & not_dual]
     if args_df.empty or mrgs_df.empty:
         return pd.DataFrame(columns=cols)
 
