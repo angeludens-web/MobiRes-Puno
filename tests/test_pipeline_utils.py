@@ -23,8 +23,12 @@ from src.reads_resistome import fastp_summary, summarize_diamond_hits
 from src.mobilome_summary import assembly_stats, mobilome_counts, parse_flagstat
 from src.master_table import (
     build_sample_master_table,
+    compute_context_summary,
     compute_mobile_fraction,
+    compute_pair_comparison,
     find_arg_mrg_colocalizations,
+    gene_element_edges,
+    load_bacmet_mapping,
 )
 from src.verify_ena_fastqs import (
     audit_fastq_batches,
@@ -345,3 +349,144 @@ def test_esm_token_batches_and_notebooks_valid() -> None:
         nb = nbformat.reads(nb_path.read_text(encoding="utf-8"), as_version=4)
         nbformat.validate(nb)
         assert len(nb.cells) >= 2
+
+
+def _phase3_fixture(root: Path, sample: str, plasmid_arg: str = "blaTEM-1") -> None:
+    """Muestra sintetica: contig 1 plasmido con integron; contig 2 con provirus en 5-9 kb."""
+    ann, mob = root / "04_annotation", root / "03_mobilome"
+    (mob / f"genomad_{sample}" / "c_summary").mkdir(parents=True, exist_ok=True)
+    (mob / f"checkv_{sample}").mkdir(parents=True, exist_ok=True)
+    (mob / f"integrons_{sample}").mkdir(parents=True, exist_ok=True)
+    ann.mkdir(parents=True, exist_ok=True)
+    c1, c2 = f"{sample}_k141_1", f"{sample}_k141_2"
+    (ann / f"{sample}.gff").write_text(
+        "##gff-version  3\n"
+        f'# Sequence Data: seqnum=1;seqlen=12000;seqhdr="{c1}"\n'
+        f"{c1}\tProdigal\tCDS\t100\t1000\t.\t+\t0\tID=1_1;\n"
+        f"{c1}\tProdigal\tCDS\t3500\t4500\t.\t-\t0\tID=1_2;\n"
+        f"{c1}\tProdigal\tCDS\t9000\t9900\t.\t+\t0\tID=1_3;\n"
+        f'# Sequence Data: seqnum=1;seqlen=15000;seqhdr="{c2}"\n'
+        f"{c2}\tProdigal\tCDS\t200\t1100\t.\t+\t0\tID=1_1;\n"
+        f"{c2}\tProdigal\tCDS\t6000\t7000\t.\t+\t0\tID=1_2;\n",
+        encoding="utf-8",
+    )
+    amr_rows = [
+        (f"{c1}_1", c1, 100, 1000, plasmid_arg, "AMR", "AMR", "BETA-LACTAM"),
+        (f"{c1}_3", c1, 9000, 9900, "qacEdelta1", "STRESS", "BIOCIDE", "QUATERNARY AMMONIUM"),
+        (f"{c2}_1", c2, 200, 1100, "tet(A)", "AMR", "AMR", "TETRACYCLINE"),
+        (f"{c2}_2", c2, 6000, 7000, "sul1", "AMR", "AMR", "SULFONAMIDE"),
+        ("NA", c2, 13000, 13600, "aph(3'')-Ib", "AMR", "AMR", "AMINOGLYCOSIDE"),
+    ]
+    pd.DataFrame(
+        [
+            {"Protein id": p, "Contig id": c, "Start": s, "Stop": e, "Element symbol": g, "Type": t,
+             "Subtype": st, "Class": cl, "Subclass": cl, "Method": "EXACTP",
+             "% Coverage of reference": 100.0, "% Identity to reference": 99.0}
+            for p, c, s, e, g, t, st, cl in amr_rows
+        ]
+    ).to_csv(ann / f"amrfinder_{sample}.tsv", sep="\t", index=False)
+    # BacMet (8 columnas): copA en c1_2; qacEdelta1 duplicado de AMRFinder (c1_3); emrE sobre tet(A) (dual)
+    (ann / f"bacmet_{sample}.tsv").write_text(
+        f"{c1}_2\tBAC0001|copA|tr|Q1|x\t88.5\t320\t92.0\t90.0\t1e-50\t300\n"
+        f"{c1}_3\tBAC0002|qacEdelta1|tr|Q2|x\t99.0\t110\t100.0\t100.0\t1e-40\t200\n"
+        f"{c2}_1\tBAC0003|emrE|tr|Q3|x\t60.0\t300\t85.0\t80.0\t1e-30\t150\n"
+        f"{c2}_2\tBAC0004|weak|tr|Q4|x\t40.0\t300\t85.0\t80.0\t1e-5\t50\n",
+        encoding="utf-8",
+    )
+    summ = mob / f"genomad_{sample}" / "c_summary"
+    pd.DataFrame([{"seq_name": c1, "plasmid_score": 0.95}]).to_csv(summ / "c_plasmid_summary.tsv", sep="\t", index=False)
+    pd.DataFrame([{"seq_name": f"{c2}|provirus_5000_9000", "virus_score": 0.9}]).to_csv(summ / "c_virus_summary.tsv", sep="\t", index=False)
+    pd.DataFrame([{"contig_id": f"{c2}|provirus_5000_9000", "checkv_quality": "Medium-quality", "completeness": 60.0}]).to_csv(
+        mob / f"checkv_{sample}" / "quality_summary.tsv", sep="\t", index=False)
+    pd.DataFrame([{"sample_id": c1, "predicted_mobility": "conjugative", "relaxase_type(s)": "MOBF", "rep_type(s)": "IncFII"}]).to_csv(
+        mob / f"mobtyper_{sample}.tsv", sep="\t", index=False)
+    # integron en c1 entre 8.5 y 10 kb (abarca qacEdelta1, no blaTEM-1)
+    pd.DataFrame(
+        [
+            {"ID_integron": "integron_01", "ID_replicon": c1, "element": "intI", "pos_beg": 8500, "pos_end": 8900, "type": "complete"},
+            {"ID_integron": "integron_01", "ID_replicon": c1, "element": "attC", "pos_beg": 9950, "pos_end": 10000, "type": "complete"},
+        ]
+    ).to_csv(mob / f"integrons_{sample}" / "part1.integrons", sep="\t", index=False)
+    (mob / f"integrons_{sample}" / "part2.integrons").write_text("# No Integron found\n", encoding="utf-8")
+    pd.DataFrame({"contig_id": [c1, c2], "meandepth": [20.0, 5.0], "breadth_pct": [100, 100], "numreads": [10, 5]}).to_csv(
+        mob / f"coverage_{sample}.tsv", sep="\t", index=False)
+
+
+def test_master_table_phase3_contexts_dedup_and_pairs(tmp_path: Path) -> None:
+    s1, s2 = "SRR41599513", "SRR41599514"
+    _phase3_fixture(tmp_path, s1)
+    _phase3_fixture(tmp_path, s2, plasmid_arg="blaOXA-1")
+    ann, mob = tmp_path / "04_annotation", tmp_path / "03_mobilome"
+
+    m1 = build_sample_master_table(s1, ann, mob, read_pairs=2_000_000)
+    g = m1.set_index("gene")
+    # qacEdelta1 de AMRFinder y de BacMet es una sola fila; el BacMet debil (40 %) se descarta
+    assert (m1["gene"] == "qacEdelta1").sum() == 1
+    assert g.loc["qacEdelta1", "annotation_sources"] == "AMRFinderPlus;BacMet"
+    assert "weak" not in set(m1["gene"])
+    # contextos a nivel de gen
+    assert g.loc["blaTEM-1", "context"] == "plasmid" and not g.loc["blaTEM-1", "in_integron"]
+    assert g.loc["qacEdelta1", "in_integron"] and g.loc["qacEdelta1", "integron_type"] == "complete"
+    assert g.loc["sul1", "context"] == "provirus" and g.loc["sul1", "checkv_quality"] == "Medium-quality"
+    assert g.loc["tet(A)", "context"] == "chromosome/unclassified"  # mismo contig, fuera del provirus
+    assert g.loc["aph(3'')-Ib", "gene_key"].endswith(":13000-13600")
+    # dual ARG/MRG (emrE sobre tet(A)) se conserva en ambas categorias
+    assert bool(g.loc["emrE", "dual_arg_mrg"]) and bool(g.loc["tet(A)", "dual_arg_mrg"])
+    # longitud, profundidad y normalizacion
+    assert g.loc["copA", "contig_length"] == 12000 and g.loc["copA", "strand"] == "-"
+    assert g.loc["blaTEM-1", "depth_per_million_pairs"] == 10.0
+    assert g.loc["blaTEM-1", "mob_predicted_mobility"] == "conjugative"
+
+    frac = compute_mobile_fraction(m1, n_boot=200).set_index("gene_category")
+    # ARGs: blaTEM-1 (plasmido), sul1 (provirus) moviles; tet(A) y aph no -> 2/4
+    assert frac.loc["ARG", "total_genes"] == 4 and frac.loc["ARG", "mobile_genes"] == 2
+    assert frac.loc["ARG", "ci95_low"] <= 0.5 <= frac.loc["ARG", "ci95_high"]
+    assert frac.loc["ARG", "mobile_fraction_depth"] == round(25 / 35, 4)
+    assert frac.loc["MRG", "mobile_genes"] == 2  # copA (plasmido) y qacEdelta1 (plasmido+integron)
+
+    ctx = compute_context_summary(m1)
+    assert abs(ctx.groupby(["sample", "gene_category"])["fraction"].sum() - 1).max() < 1e-3
+
+    coloc = find_arg_mrg_colocalizations(m1)
+    pairs = set(zip(coloc["arg_gene"], coloc["mrg_gene"]))
+    assert ("blaTEM-1", "copA") in pairs and ("blaTEM-1", "qacEdelta1") in pairs
+    assert ("tet(A)", "emrE") not in pairs  # misma proteina: no es co-localizacion
+    assert coloc.set_index(["arg_gene", "mrg_gene"]).loc[("blaTEM-1", "copA"), "distance_bp"] == 2500.0
+
+    m2 = build_sample_master_table(s2, ann, mob, read_pairs=4_000_000)
+    master = pd.concat([m1, m2], ignore_index=True)
+    samples = pd.read_csv(REPO_ROOT / "config" / "samples.csv")
+    cmp_ = compute_pair_comparison(master, samples[samples["pair"] == "B"])
+    arg = cmp_[(cmp_["level"] == "category") & (cmp_["gene_category"] == "ARG")].iloc[0]
+    assert arg["sample_1"] == s1 and arg["sample_2"] == s2
+    assert arg["log2fc_abund"] == -1.0  # misma profundidad, el doble de lecturas en s2
+    bl = cmp_[cmp_["class"] == "BETA-LACTAM"].iloc[0]
+    assert bl["n_genes_1"] == 1 and bl["n_genes_2"] == 1
+
+    edges = gene_element_edges(master)
+    assert {"plasmid (conjugative)", "integron", "provirus"} <= set(edges["element"])
+
+
+def test_bacmet_mapping_and_context_figures(tmp_path: Path) -> None:
+    mp = tmp_path / "BacMet2_EXP.753.mapping.txt"
+    mp.write_text("BacMet_ID\tGene_name\tAccession\tOrganism\tLocation\tCompound\nBAC0001\tcopA\tQ1\tE. coli\tChromosome\tCopper (Cu)\n", encoding="utf-8")
+    assert load_bacmet_mapping(mp) == {"BAC0001": "Copper (Cu)"}
+
+    from src import context_figures as cf
+
+    s1, s2 = "SRR41599513", "SRR41599514"
+    _phase3_fixture(tmp_path, s1)
+    _phase3_fixture(tmp_path, s2)
+    ann, mob = tmp_path / "04_annotation", tmp_path / "03_mobilome"
+    master = pd.concat([build_sample_master_table(s, ann, mob, read_pairs=10**6) for s in (s1, s2)], ignore_index=True)
+    samples = pd.read_csv(REPO_ROOT / "config" / "samples.csv")
+    samples = samples[samples["pair"] == "B"]
+    coloc = find_arg_mrg_colocalizations(master)
+    out = tmp_path / "fig"
+    out.mkdir()
+    assert cf.plot_context_bars(compute_context_summary(master), samples, out / "a.png").exists()
+    sel = cf.select_contigs_for_maps(master, coloc)
+    assert len(sel) >= 2
+    assert cf.plot_contig_maps(master, sel, ann, mob, out / "b.png").exists()
+    assert cf.plot_pair_comparison(compute_pair_comparison(master, samples), out / "c.png").exists()
+    assert cf.plot_gene_element_network(gene_element_edges(master), samples, out / "d.png").exists()
