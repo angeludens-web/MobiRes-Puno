@@ -505,3 +505,30 @@ def test_bacmet_unnamed_entries_use_bacmet_id(tmp_path: Path) -> None:
     bac = load_bacmet("S1", tmp_path).set_index("protein_id")
     assert bac.loc["S1_k141_1_1", "gene"] == "BAC0750"
     assert bac.loc["S1_k141_2_1", "gene"] == "abeM"
+
+
+def test_phase4_class_harmonization_and_depth_curves(tmp_path) -> None:
+    from src.compare_tools import canonical_classes, gene_key, load_args_oap
+    from src.depth_curves import parse_name, recommend, summarize
+
+    assert canonical_classes("macrolide antibiotic; streptogramin antibiotic") == ["mls"]
+    assert canonical_classes("AMINOGLYCOSIDE/QUINOLONE") == ["aminoglycoside", "quinolone"]
+    assert canonical_classes("fluoroquinolone antibiotic; tetracycline antibiotic; penam") == ["multidrug"]
+    assert gene_key("blaOXA-1") == gene_key("OXA-1") == "oxa1"
+    assert parse_name("SRR1_p25_s11") == {"run": "SRR1", "pct": 25, "seed": 11}
+    assert parse_name("SRR1") == {"run": "SRR1", "pct": 100, "seed": 0}
+
+    tab = tmp_path / "sub.txt"
+    tab.write_text("subtype\tSRR1\tSRR1_p10_s11\nbeta-lactam__TEM-1\t3\t0\ntetracycline__tetA\t1\t1\n", encoding="utf-8")
+    long_df = load_args_oap(tab)
+    assert set(long_df.loc[long_df["sample"] == "SRR1", "gene"]) == {"TEM-1", "tetA"}
+    assert set(long_df.loc[long_df["sample"] == "SRR1_p10_s11", "gene"]) == {"tetA"}
+
+    rich = pd.DataFrame(
+        [{"run": "SRR1", "tool": "T", "pct": p, "seed": s, "n_genes": n}
+         for p, s, n in [(10, 11, 5), (10, 22, 6), (50, 11, 9), (50, 22, 9), (100, 0, 10)]]
+    )
+    summ = summarize(rich, {"SRR1": 1_000_000})
+    assert summ.loc[summ["pct"] == 50, "frac_of_full"].iloc[0] == 0.9
+    rec = recommend(rich, summ, {"SRR1": 1_000_000})
+    assert rec.iloc[0]["min_pct_90"] == 50
