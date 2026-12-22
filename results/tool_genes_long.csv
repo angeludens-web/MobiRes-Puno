@@ -1,0 +1,994 @@
+sample,tool,gene,gene_key,drug_class
+SRR41376980,RGI lecturas,cmlA5,cmla5,phenicol antibiotic
+SRR41376980,RGI lecturas,msrE,msre,macrolide antibiotic; streptogramin antibiotic
+SRR41376980,RGI lecturas,TLA-2,tla2,monobactam; cephalosporin
+SRR41376980,RGI lecturas,CARB-4,carb4,penicillin beta-lactam
+SRR41376980,RGI lecturas,gadX,gadx,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam
+SRR41376980,RGI lecturas,mdtF,mdtf,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam
+SRR41376980,RGI lecturas,mdtP,mdtp,nucleoside antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,dfrA21,dfra21,diaminopyrimidine antibiotic
+SRR41376980,RGI lecturas,catB3,catb3,phenicol antibiotic
+SRR41376980,RGI lecturas,lnuA,lnua,lincosamide antibiotic
+SRR41376980,RGI lecturas,cpxA,cpxa,aminoglycoside antibiotic; aminocoumarin antibiotic
+SRR41376980,RGI lecturas,smeD,smed,macrolide antibiotic; fluoroquinolone antibiotic; tetracycline antibiotic; phenicol antibiotic
+SRR41376980,RGI lecturas,lsaE,lsae,lincosamide antibiotic; streptogramin antibiotic; pleuromutilin antibiotic
+SRR41376980,RGI lecturas,vanXY gene in vanG cluster,vanxygeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,OXA-46,oxa46,penicillin beta-lactam
+SRR41376980,RGI lecturas,mdtH,mdth,fluoroquinolone antibiotic
+SRR41376980,RGI lecturas,catB8,catb8,phenicol antibiotic
+SRR41376980,RGI lecturas,OXA-4,oxa4,cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,amrB,amrb,macrolide antibiotic; aminoglycoside antibiotic
+SRR41376980,RGI lecturas,mdtA,mdta,aminocoumarin antibiotic
+SRR41376980,RGI lecturas,catP,catp,phenicol antibiotic
+SRR41376980,RGI lecturas,lnuC,lnuc,lincosamide antibiotic
+SRR41376980,RGI lecturas,mphF,mphf,macrolide antibiotic
+SRR41376980,RGI lecturas,tet(W),tetw,tetracycline antibiotic
+SRR41376980,RGI lecturas,tetA(P),tetap,tetracycline antibiotic
+SRR41376980,RGI lecturas,mdtG,mdtg,phosphonic acid antibiotic
+SRR41376980,RGI lecturas,AAC(3)-Ib,aac3ib,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,tet(B),tetb,tetracycline antibiotic
+SRR41376980,RGI lecturas,adeJ,adej,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376980,RGI lecturas,QnrB19,qnrb19,fluoroquinolone antibiotic
+SRR41376980,RGI lecturas,aadA25,aada25,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,TLA-1,tla1,monobactam; cephalosporin
+SRR41376980,RGI lecturas,emrK,emrk,tetracycline antibiotic
+SRR41376980,RGI lecturas,PER-2,per2,monobactam; carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,ErmF,ermf,macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic
+SRR41376980,RGI lecturas,eptA,epta,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,aadA,aada,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,GES-11,ges11,carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,OXA-347,oxa347,penicillin beta-lactam
+SRR41376980,RGI lecturas,AcrS,acrs,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,CARB-9,carb9,penicillin beta-lactam
+SRR41376980,RGI lecturas,arr-3,arr3,rifamycin antibiotic
+SRR41376980,RGI lecturas,AAC(6')-IIc,aac6iic,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,CfxA,cfxa,cephalosporin
+SRR41376980,RGI lecturas,tet(X),tetx,glycylcycline; tetracycline antibiotic
+SRR41376980,RGI lecturas,CRP,crp,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam
+SRR41376980,RGI lecturas,lnuB,lnub,lincosamide antibiotic
+SRR41376980,RGI lecturas,mdtB,mdtb,aminocoumarin antibiotic
+SRR41376980,RGI lecturas,LCR-1,lcr1,cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,OXA-129,oxa129,penicillin beta-lactam
+SRR41376980,RGI lecturas,tet(C),tetc,tetracycline antibiotic
+SRR41376980,RGI lecturas,tet(G),tetg,tetracycline antibiotic
+SRR41376980,RGI lecturas,smeE,smee,macrolide antibiotic; fluoroquinolone antibiotic; tetracycline antibiotic; phenicol antibiotic
+SRR41376980,RGI lecturas,tet(40),tet40,tetracycline antibiotic
+SRR41376980,RGI lecturas,GES-8,ges8,carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,TEM-96,tem96,monobactam; cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,EreA,erea,macrolide antibiotic
+SRR41376980,RGI lecturas,RCP-1,rcp1,penicillin beta-lactam
+SRR41376980,RGI lecturas,APH(6)-Id,aph6id,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,sul2,sul2,sulfonamide antibiotic
+SRR41376980,RGI lecturas,sul1,sul1,sulfonamide antibiotic
+SRR41376980,RGI lecturas,dfrB3,dfrb3,diaminopyrimidine antibiotic
+SRR41376980,RGI lecturas,acrB,acrb,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,tet(39),tet39,tetracycline antibiotic
+SRR41376980,RGI lecturas,OXA-2,oxa2,cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,cmlA4,cmla4,phenicol antibiotic
+SRR41376980,RGI lecturas,AER-1,aer1,penicillin beta-lactam
+SRR41376980,RGI lecturas,MexE,mexe,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376980,RGI lecturas,aadA15,aada15,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,mphA,mpha,macrolide antibiotic
+SRR41376980,RGI lecturas,mel,mel,macrolide antibiotic; streptogramin antibiotic
+SRR41376980,RGI lecturas,OXA-16,oxa16,penicillin beta-lactam
+SRR41376980,RGI lecturas,EreD,ered,macrolide antibiotic
+SRR41376980,RGI lecturas,mef(B),mefb,macrolide antibiotic
+SRR41376980,RGI lecturas,ceoB,ceob,fluoroquinolone antibiotic; aminoglycoside antibiotic
+SRR41376980,RGI lecturas,mdtC,mdtc,aminocoumarin antibiotic
+SRR41376980,RGI lecturas,APH(3')-IIIa,aph3iiia,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,aadA6/aadA10,aada6aada10,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,evgS,evgs,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic
+SRR41376980,RGI lecturas,ANT(2'')-Ia,ant2ia,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,tet(32),tet32,tetracycline antibiotic
+SRR41376980,RGI lecturas,aadA5,aada5,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,aadA22,aada22,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,acrD,acrd,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,mdtN,mdtn,nucleoside antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,CARB-7,carb7,penicillin beta-lactam
+SRR41376980,RGI lecturas,QnrVC1,qnrvc1,fluoroquinolone antibiotic
+SRR41376980,RGI lecturas,aadA7,aada7,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,tet(Q),tetq,tetracycline antibiotic
+SRR41376980,RGI lecturas,AcrF,acrf,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,Erm(35),erm35,macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic
+SRR41376980,RGI lecturas,Plasmid-encoded cat (pp-cat),plasmidencodedcatppcat,phenicol antibiotic
+SRR41376980,RGI lecturas,EreA2,erea2,macrolide antibiotic
+SRR41376980,RGI lecturas,ErmB,ermb,macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic
+SRR41376980,RGI lecturas,smeR,smer,aminoglycoside antibiotic; cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,arnA,arna,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,MexD,mexd,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; aminocoumarin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376980,RGI lecturas,catQ,catq,phenicol antibiotic
+SRR41376980,RGI lecturas,vanR gene in vanG cluster,vanrgeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,OXA-205,oxa205,penicillin beta-lactam
+SRR41376980,RGI lecturas,lnuF,lnuf,lincosamide antibiotic
+SRR41376980,RGI lecturas,aadA24,aada24,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,tet(M),tetm,tetracycline antibiotic
+SRR41376980,RGI lecturas,AAC(6')-Ib11,aac6ib11,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,emrA,emra,fluoroquinolone antibiotic
+SRR41376980,RGI lecturas,mexY,mexy,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,rmtF,rmtf,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,linG,ling,lincosamide antibiotic
+SRR41376980,RGI lecturas,EreB,ereb,macrolide antibiotic
+SRR41376980,RGI lecturas,APH(3'')-Ib,aph3ib,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,mdtE,mdte,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam
+SRR41376980,RGI lecturas,MexB,mexb,macrolide antibiotic; fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; diaminopyrimidine antibiotic; sulfonamide antibiotic; phenicol antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,OXA-1,oxa1,cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,tet(A),teta,tetracycline antibiotic
+SRR41376980,RGI lecturas,tet(36),tet36,tetracycline antibiotic
+SRR41376980,RGI lecturas,lnuD,lnud,lincosamide antibiotic
+SRR41376980,RGI lecturas,dfrA1,dfra1,diaminopyrimidine antibiotic
+SRR41376980,RGI lecturas,aadA8,aada8,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,dfrA15,dfra15,diaminopyrimidine antibiotic
+SRR41376980,RGI lecturas,smeB,smeb,aminoglycoside antibiotic; cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,AAC(6')-Ib7,aac6ib7,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,tet(O),teto,tetracycline antibiotic
+SRR41376980,RGI lecturas,aadA6,aada6,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,PmrF,pmrf,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,OpmH,opmh,disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,MexW,mexw,macrolide antibiotic; fluoroquinolone antibiotic; tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,MexK,mexk,macrolide antibiotic; tetracycline antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,TriC,tric,disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,mphG,mphg,macrolide antibiotic
+SRR41376980,RGI lecturas,OXA-477,oxa477,penicillin beta-lactam
+SRR41376980,RGI lecturas,kdpE,kdpe,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,gadW,gadw,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam
+SRR41376980,RGI lecturas,AAC(6')-Il,aac6il,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,aadA10,aada10,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,TLA-3,tla3,monobactam; cephalosporin
+SRR41376980,RGI lecturas,AAC(3)-IId,aac3iid,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,Mef(En2),mefen2,macrolide antibiotic; lincosamide antibiotic
+SRR41376980,RGI lecturas,OXA-296,oxa296,penicillin beta-lactam
+SRR41376980,RGI lecturas,OXA-373,oxa373,carbapenem; penicillin beta-lactam
+SRR41376980,RGI lecturas,aadS,aads,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,Pseudomonas aeruginosa CpxR,pseudomonasaeruginosacpxr,macrolide antibiotic; fluoroquinolone antibiotic; monobactam; aminoglycoside antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; diaminopyrimidine antibiotic; sulfonamide antibiotic; phenicol antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,MCR-4.3,mcr43,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,floR,flor,phenicol antibiotic
+SRR41376980,RGI lecturas,tet(X4),tetx4,glycylcycline; tetracycline antibiotic
+SRR41376980,RGI lecturas,MuxA,muxa,macrolide antibiotic; monobactam; tetracycline antibiotic; aminocoumarin antibiotic
+SRR41376980,RGI lecturas,MexF,mexf,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376980,RGI lecturas,MuxC,muxc,macrolide antibiotic; monobactam; tetracycline antibiotic; aminocoumarin antibiotic
+SRR41376980,RGI lecturas,MuxB,muxb,macrolide antibiotic; monobactam; tetracycline antibiotic; aminocoumarin antibiotic
+SRR41376980,RGI lecturas,MrmA,mrma,macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic; oxazolidinone antibiotic; phenicol antibiotic
+SRR41376980,RGI lecturas,AxyY,axyy,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; cephalosporin
+SRR41376980,RGI lecturas,Escherichia coli acrA,escherichiacoliacra,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,tet(W/N/W),tetwnw,tetracycline antibiotic
+SRR41376980,RGI lecturas,Campylobacter coli chloramphenicol acetyltransferase,campylobactercolichloramphenicolacetyltransferase,phenicol antibiotic
+SRR41376980,RGI lecturas,OXA-436,oxa436,carbapenem; penicillin beta-lactam
+SRR41376980,RGI lecturas,rpoB2,rpob2,rifamycin antibiotic
+SRR41376980,RGI lecturas,Staphylococcus intermedius chloramphenicol acetyltransferase,staphylococcusintermediuschloramphenicolacetyltransferase,phenicol antibiotic
+SRR41376980,RGI lecturas,NPS-1,nps1,cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,dfrA6,dfra6,diaminopyrimidine antibiotic
+SRR41376980,RGI lecturas,mphE,mphe,macrolide antibiotic
+SRR41376980,RGI lecturas,Klebsiella pneumoniae KpnH,klebsiellapneumoniaekpnh,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,OXA-280,oxa280,carbapenem; penicillin beta-lactam
+SRR41376980,RGI lecturas,qacEdelta1,qacedelta1,disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,mecC-type mecI,mecctypemeci,penicillin beta-lactam
+SRR41376980,RGI lecturas,OmpA,ompa,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,cmlA9,cmla9,phenicol antibiotic
+SRR41376980,RGI lecturas,LptD,lptd,carbapenem; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,dfrB4,dfrb4,diaminopyrimidine antibiotic
+SRR41376980,RGI lecturas,tet(X5),tetx5,tetracycline antibiotic
+SRR41376980,RGI lecturas,23S rRNA (adenine(2058)-N(6))-methyltransferase Erm(A),23srrnaadenine2058n6methyltransferaseerma,macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic
+SRR41376980,RGI lecturas,AAC(6')-Ib-cr9,aac6ibcr9,fluoroquinolone antibiotic; aminoglycoside antibiotic
+SRR41376980,RGI lecturas,BEL-4,bel4,monobactam; cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,LHK-2,lhk2,carbapenem; cephalosporin
+SRR41376980,RGI lecturas,LHK-6,lhk6,carbapenem; cephalosporin
+SRR41376980,RGI lecturas,OXA-547,oxa547,carbapenem; penicillin beta-lactam
+SRR41376980,RGI lecturas,OXA-823,oxa823,cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,PAU-1,pau1,carbapenem; cephalosporin
+SRR41376980,RGI lecturas,RSD2-2,rsd22,carbapenem; cephalosporin
+SRR41376980,RGI lecturas,OXA-796,oxa796,cephalosporin; penicillin beta-lactam
+SRR41376980,RGI lecturas,RSD2-1,rsd21,carbapenem; cephalosporin
+SRR41376980,RGI lecturas,MexG,mexg,fluoroquinolone antibiotic; tetracycline antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,MexI,mexi,fluoroquinolone antibiotic; tetracycline antibiotic; disinfecting agents and antiseptics
+SRR41376980,RGI lecturas,TolC,tolc,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,MCR-5.1,mcr51,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI lecturas,Bifidobacterium adolescentis rpoB mutants conferring resistance to rifampicin,bifidobacteriumadolescentisrpobmutantsconferringresistancetorifampicin,rifamycin antibiotic
+SRR41376980,RGI lecturas,tet(O/W/32/O),tetow32o,tetracycline antibiotic
+SRR41376980,RGI lecturas,LnuH,lnuh,lincosamide antibiotic
+SRR41376980,RGI lecturas,AAC(6')-I33,aac6i33,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,ANT(3'')-II-AAC(6')-IId bifunctional protein,ant3iiaac6iidbifunctionalprotein,aminoglycoside antibiotic
+SRR41376980,RGI lecturas,Mrx,mrx,macrolide antibiotic
+SRR41376980,RGI lecturas,EstT,estt,macrolide antibiotic
+SRR41376980,RGI lecturas,mef(C),mefc,macrolide antibiotic; tetracycline antibiotic
+SRR41376980,RGI lecturas,aac(6')-Ib-cr10,aac6ibcr10,fluoroquinolone antibiotic; aminoglycoside antibiotic
+SRR41376980,RGI lecturas,RATA-2,rata2,carbapenem
+SRR41376980,RGI lecturas,FOX-18,fox18,cephalosporin
+SRR41376980,RGI lecturas,OXA-1056,oxa1056,carbapenem; penicillin beta-lactam
+SRR41376980,RGI lecturas,RASA-1,rasa1,cephalosporin
+SRR41376980,RGI lecturas,VEB-33,veb33,monobactam; cephalosporin
+SRR41376980,RGI lecturas,AAC(3)-Ib/AAC(6')-Ib3 bifunctional protein,aac3ibaac6ib3bifunctionalprotein,aminoglycoside antibiotic
+SRR41376980,RGI contigs,qacJ,qacj,disinfecting agents and antiseptics
+SRR41376980,RGI contigs,vanT gene in vanG cluster,vantgeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI contigs,OXA-2,oxa2,cephalosporin; penicillin beta-lactam
+SRR41376980,RGI contigs,aadA7,aada7,aminoglycoside antibiotic
+SRR41376980,RGI contigs,linG,ling,lincosamide antibiotic
+SRR41376980,RGI contigs,aadA,aada,aminoglycoside antibiotic
+SRR41376980,RGI contigs,adeF,adef,fluoroquinolone antibiotic; tetracycline antibiotic
+SRR41376980,RGI contigs,FosI,fosi,phosphonic acid antibiotic
+SRR41376980,RGI contigs,APH(3'')-Ib,aph3ib,aminoglycoside antibiotic
+SRR41376980,RGI contigs,GES-1,ges1,carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376980,RGI contigs,tet(36),tet36,tetracycline antibiotic
+SRR41376980,RGI contigs,mphE,mphe,macrolide antibiotic
+SRR41376980,RGI contigs,msrE,msre,macrolide antibiotic; streptogramin antibiotic
+SRR41376980,RGI contigs,tet(C),tetc,tetracycline antibiotic
+SRR41376980,RGI contigs,aadA6,aada6,aminoglycoside antibiotic
+SRR41376980,RGI contigs,AAC(6')-Ib10,aac6ib10,aminoglycoside antibiotic
+SRR41376980,RGI contigs,OXA-796,oxa796,cephalosporin; penicillin beta-lactam
+SRR41376980,RGI contigs,qacEdelta1,qacedelta1,disinfecting agents and antiseptics
+SRR41376980,RGI contigs,sul1,sul1,sulfonamide antibiotic
+SRR41376980,RGI contigs,qacG,qacg,disinfecting agents and antiseptics
+SRR41376980,RGI contigs,LnuH,lnuh,lincosamide antibiotic
+SRR41376980,RGI contigs,ErmF,ermf,macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic
+SRR41376980,RGI contigs,RCP-1,rcp1,penicillin beta-lactam
+SRR41376980,RGI contigs,EreA2,erea2,macrolide antibiotic
+SRR41376980,RGI contigs,AAC(6')-IIa,aac6iia,aminoglycoside antibiotic
+SRR41376980,RGI contigs,tet(O),teto,tetracycline antibiotic
+SRR41376980,RGI contigs,tet(Q),tetq,tetracycline antibiotic
+SRR41376980,RGI contigs,vanW gene in vanI cluster,vanwgeneinvanicluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376980,RGI contigs,Neisseria gonorrhoeae folP with mutation conferring resistance to sulfonamides,neisseriagonorrhoeaefolpwithmutationconferringresistancetosulfonamides,sulfonamide antibiotic
+SRR41376980,AMRFinderPlus,msr(D),msrd,MACROLIDE/STREPTOGRAMIN
+SRR41376980,AMRFinderPlus,mef(A),mefa,MACROLIDE
+SRR41376980,AMRFinderPlus,bla,bla,BETA-LACTAM
+SRR41376980,AMRFinderPlus,lnu(F),lnuf,LINCOSAMIDE
+SRR41376980,AMRFinderPlus,erm(A),erma,LINCOSAMIDE/MACROLIDE
+SRR41376980,AMRFinderPlus,vat,vat,STREPTOGRAMIN
+SRR41376980,AMRFinderPlus,aadA5,aada5,AMINOGLYCOSIDE
+SRR41376980,AMRFinderPlus,lnu(C),lnuc,LINCOSAMIDE
+SRR41376980,AMRFinderPlus,fosX,fosx,FOSFOMYCIN
+SRR41376980,AMRFinderPlus,aph(3'')-Ib,aph3ib,AMINOGLYCOSIDE
+SRR41376980,AMRFinderPlus,erm(F),ermf,LINCOSAMIDE/MACROLIDE/STREPTOGRAMIN
+SRR41376980,AMRFinderPlus,blaOXA,oxa,BETA-LACTAM
+SRR41376980,AMRFinderPlus,ere(A),erea,MACROLIDE
+SRR41376980,AMRFinderPlus,mph(A),mpha,MACROLIDE
+SRR41376980,AMRFinderPlus,floR,flor,PHENICOL
+SRR41376980,AMRFinderPlus,tet(G),tetg,TETRACYCLINE
+SRR41376980,AMRFinderPlus,lnu(I),lnui,LINCOSAMIDE
+SRR41376980,AMRFinderPlus,ere(B),ereb,MACROLIDE
+SRR41376980,AMRFinderPlus,aadA7,aada7,AMINOGLYCOSIDE
+SRR41376980,AMRFinderPlus,blaPAU,pau,BETA-LACTAM
+SRR41376980,AMRFinderPlus,lnu(H),lnuh,LINCOSAMIDE
+SRR41376980,AMRFinderPlus,blaGES-1,ges1,BETA-LACTAM
+SRR41376980,AMRFinderPlus,tet(C),tetc,TETRACYCLINE
+SRR41376980,AMRFinderPlus,mef(B),mefb,MACROLIDE
+SRR41376980,AMRFinderPlus,aadA6,aada6,AMINOGLYCOSIDE
+SRR41376980,AMRFinderPlus,erm,erm,MACROLIDE
+SRR41376980,AMRFinderPlus,blaTLA,tla,BETA-LACTAM
+SRR41376980,AMRFinderPlus,blaAER,aer,BETA-LACTAM
+SRR41376980,AMRFinderPlus,blaOXA-2,oxa2,BETA-LACTAM
+SRR41376980,AMRFinderPlus,mph(E),mphe,MACROLIDE
+SRR41376980,AMRFinderPlus,msr(E),msre,MACROLIDE/STREPTOGRAMIN
+SRR41376980,AMRFinderPlus,catB3,catb3,PHENICOL
+SRR41376980,AMRFinderPlus,tmexC,tmexc,TETRACYCLINE
+SRR41376980,AMRFinderPlus,aac(6')-Ib-cr5,aac6ibcr5,AMINOGLYCOSIDE/QUINOLONE
+SRR41376980,AMRFinderPlus,blaOXA-796,oxa796,BETA-LACTAM
+SRR41376980,AMRFinderPlus,sul1,sul1,SULFONAMIDE
+SRR41376980,AMRFinderPlus,aac(6'),aac6,AMINOGLYCOSIDE
+SRR41376980,AMRFinderPlus,aadA1,aada1,AMINOGLYCOSIDE
+SRR41376980,AMRFinderPlus,tet(Q),tetq,TETRACYCLINE
+SRR41376980,AMRFinderPlus,ampC,ampc,BETA-LACTAM
+SRR41376980,AMRFinderPlus,aadS,aads,AMINOGLYCOSIDE
+SRR41376980,AMRFinderPlus,aph(6)-Id,aph6id,AMINOGLYCOSIDE
+SRR41376980,AMRFinderPlus,blaNPS,nps,BETA-LACTAM
+SRR41376980,AMRFinderPlus,blaRCP,rcp,BETA-LACTAM
+SRR41376980,AMRFinderPlus,mph,mph,MACROLIDE
+SRR41376979,RGI lecturas,cpxA,cpxa,aminoglycoside antibiotic; aminocoumarin antibiotic
+SRR41376979,RGI lecturas,adeF,adef,fluoroquinolone antibiotic; tetracycline antibiotic
+SRR41376979,RGI lecturas,FosA2,fosa2,phosphonic acid antibiotic
+SRR41376979,RGI lecturas,CMY-70,cmy70,cephalosporin
+SRR41376979,RGI lecturas,mdtF,mdtf,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam
+SRR41376979,RGI lecturas,sdiA,sdia,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,fosA5,fosa5,fluoroquinolone antibiotic; aminoglycoside antibiotic; phosphonic acid antibiotic
+SRR41376979,RGI lecturas,IND-2,ind2,carbapenem
+SRR41376979,RGI lecturas,smeD,smed,macrolide antibiotic; fluoroquinolone antibiotic; tetracycline antibiotic; phenicol antibiotic
+SRR41376979,RGI lecturas,OprN,oprn,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376979,RGI lecturas,QnrB61,qnrb61,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,mdtH,mdth,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,mdtA,mdta,aminocoumarin antibiotic
+SRR41376979,RGI lecturas,rosB,rosb,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,QnrB59,qnrb59,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,adeJ,adej,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376979,RGI lecturas,QnrB19,qnrb19,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,AIM-1,aim1,cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,mdtB,mdtb,aminocoumarin antibiotic
+SRR41376979,RGI lecturas,QnrD1,qnrd1,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,QnrB62,qnrb62,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,adeB,adeb,glycylcycline; tetracycline antibiotic
+SRR41376979,RGI lecturas,smeE,smee,macrolide antibiotic; fluoroquinolone antibiotic; tetracycline antibiotic; phenicol antibiotic
+SRR41376979,RGI lecturas,CRP,crp,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam
+SRR41376979,RGI lecturas,ANT(6)-Ia,ant6ia,aminoglycoside antibiotic
+SRR41376979,RGI lecturas,sul2,sul2,sulfonamide antibiotic
+SRR41376979,RGI lecturas,tet(G),tetg,tetracycline antibiotic
+SRR41376979,RGI lecturas,APH(6)-Id,aph6id,aminoglycoside antibiotic
+SRR41376979,RGI lecturas,acrB,acrb,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,AAC(6')-Ib-SK,aac6ibsk,aminoglycoside antibiotic
+SRR41376979,RGI lecturas,dfrB3,dfrb3,diaminopyrimidine antibiotic
+SRR41376979,RGI lecturas,CAU-1,cau1,carbapenem; penicillin beta-lactam
+SRR41376979,RGI lecturas,H-NS,hns,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic
+SRR41376979,RGI lecturas,ceoB,ceob,fluoroquinolone antibiotic; aminoglycoside antibiotic
+SRR41376979,RGI lecturas,rosA,rosa,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,mef(B),mefb,macrolide antibiotic
+SRR41376979,RGI lecturas,mdtC,mdtc,aminocoumarin antibiotic
+SRR41376979,RGI lecturas,emrR,emrr,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,CMY-101,cmy101,cephalosporin
+SRR41376979,RGI lecturas,abeM,abem,fluoroquinolone antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,cmx,cmx,phenicol antibiotic
+SRR41376979,RGI lecturas,acrD,acrd,aminoglycoside antibiotic
+SRR41376979,RGI lecturas,dfrC,dfrc,diaminopyrimidine antibiotic
+SRR41376979,RGI lecturas,ACT-12,act12,carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,adeI,adei,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376979,RGI lecturas,AcrF,acrf,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,norA,nora,fluoroquinolone antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,MexD,mexd,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; aminocoumarin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376979,RGI lecturas,arnA,arna,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,ramA,rama,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,adeK,adek,macrolide antibiotic; fluoroquinolone antibiotic; lincosamide antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376979,RGI lecturas,aadA11,aada11,aminoglycoside antibiotic
+SRR41376979,RGI lecturas,emrA,emra,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,MdtK,mdtk,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,mexY,mexy,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,QnrB5,qnrb5,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,bacA,baca,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,emrB,emrb,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,marA,mara,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,MexB,mexb,macrolide antibiotic; fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; diaminopyrimidine antibiotic; sulfonamide antibiotic; phenicol antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,smeB,smeb,aminoglycoside antibiotic; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,aadA6,aada6,aminoglycoside antibiotic
+SRR41376979,RGI lecturas,OpmH,opmh,disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,TriC,tric,disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,MexK,mexk,macrolide antibiotic; tetracycline antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,mexQ,mexq,macrolide antibiotic; carbapenem; tetracycline antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,MexW,mexw,macrolide antibiotic; fluoroquinolone antibiotic; tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,mexN,mexn,phenicol antibiotic
+SRR41376979,RGI lecturas,CPS-1,cps1,carbapenem
+SRR41376979,RGI lecturas,vanI,vani,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,vanR gene in vanI cluster,vanrgeneinvanicluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,kdpE,kdpe,aminoglycoside antibiotic
+SRR41376979,RGI lecturas,oqxA,oqxa,fluoroquinolone antibiotic; glycylcycline; tetracycline antibiotic; diaminopyrimidine antibiotic; nitrofuran antibiotic
+SRR41376979,RGI lecturas,msbA,msba,nitroimidazole antibiotic
+SRR41376979,RGI lecturas,oqxB,oqxb,fluoroquinolone antibiotic; glycylcycline; tetracycline antibiotic; diaminopyrimidine antibiotic; nitrofuran antibiotic
+SRR41376979,RGI lecturas,rphB,rphb,rifamycin antibiotic
+SRR41376979,RGI lecturas,OXA-443,oxa443,cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,Mef(En2),mefen2,macrolide antibiotic; lincosamide antibiotic
+SRR41376979,RGI lecturas,Klebsiella pneumoniae acrA,klebsiellapneumoniaeacra,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,Enterobacter cloacae acrA,enterobactercloacaeacra,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,MuxB,muxb,macrolide antibiotic; monobactam; tetracycline antibiotic; aminocoumarin antibiotic
+SRR41376979,RGI lecturas,MuxC,muxc,macrolide antibiotic; monobactam; tetracycline antibiotic; aminocoumarin antibiotic
+SRR41376979,RGI lecturas,MexF,mexf,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376979,RGI lecturas,Escherichia coli acrA,escherichiacoliacra,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,PmpM,pmpm,fluoroquinolone antibiotic; aminoglycoside antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,OprM,oprm,macrolide antibiotic; fluoroquinolone antibiotic; monobactam; aminoglycoside antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; diaminopyrimidine antibiotic; sulfonamide antibiotic; phenicol antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,QepA2,qepa2,fluoroquinolone antibiotic
+SRR41376979,RGI lecturas,OprZ,oprz,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; cephalosporin
+SRR41376979,RGI lecturas,FosA6,fosa6,phosphonic acid antibiotic
+SRR41376979,RGI lecturas,Escherichia coli mdfA,escherichiacolimdfa,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,rpoB2,rpob2,rifamycin antibiotic
+SRR41376979,RGI lecturas,AxyY,axyy,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; cephalosporin
+SRR41376979,RGI lecturas,OXA-274,oxa274,carbapenem; penicillin beta-lactam
+SRR41376979,RGI lecturas,Klebsiella pneumoniae OmpK37,klebsiellapneumoniaeompk37,monobactam; carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,Klebsiella pneumoniae KpnE,klebsiellapneumoniaekpne,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,Klebsiella pneumoniae KpnF,klebsiellapneumoniaekpnf,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,Klebsiella pneumoniae KpnG,klebsiellapneumoniaekpng,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,ArnT,arnt,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,OmpA,ompa,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,eptB,eptb,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,LptD,lptd,carbapenem; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,OXA-668,oxa668,carbapenem; penicillin beta-lactam
+SRR41376979,RGI lecturas,RanA,rana,aminoglycoside antibiotic
+SRR41376979,RGI lecturas,OXA-667,oxa667,carbapenem; penicillin beta-lactam
+SRR41376979,RGI lecturas,PLA-2a,pla2a,carbapenem; cephalosporin
+SRR41376979,RGI lecturas,PLA-3,pla3,carbapenem; cephalosporin
+SRR41376979,RGI lecturas,Limosilactobacillus reuteri cat-TC,limosilactobacillusreutericattc,phenicol antibiotic
+SRR41376979,RGI lecturas,TolC,tolc,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics
+SRR41376979,RGI lecturas,MexI,mexi,fluoroquinolone antibiotic; tetracycline antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI lecturas,Bifidobacterium adolescentis rpoB mutants conferring resistance to rifampicin,bifidobacteriumadolescentisrpobmutantsconferringresistancetorifampicin,rifamycin antibiotic
+SRR41376979,RGI lecturas,Rm3,rm3,carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,YojI,yoji,peptide antibiotic; ribosomally synthesized and post-translationally modified peptide antibiotics; lasso peptide antibiotics
+SRR41376979,RGI lecturas,RATA-1,rata1,carbapenem
+SRR41376979,RGI lecturas,dfrB11,dfrb11,diaminopyrimidine antibiotic
+SRR41376979,RGI lecturas,dfrB10,dfrb10,diaminopyrimidine antibiotic
+SRR41376979,RGI lecturas,AIM-2,aim2,cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,MdtQ,mdtq,monobactam; carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,ACT-112,act112,carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,MUN-1,mun1,cephalosporin
+SRR41376979,RGI lecturas,ACT-131,act131,carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,OXA-1238,oxa1238,penicillin beta-lactam
+SRR41376979,RGI lecturas,OXA-956,oxa956,penicillin beta-lactam
+SRR41376979,RGI lecturas,PLA-4,pla4,carbapenem; cephalosporin
+SRR41376979,RGI lecturas,OXY-11-1,oxy111,monobactam; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI lecturas,RAHN-3,rahn3,cephalosporin
+SRR41376979,RGI lecturas,OXA-944,oxa944,carbapenem; penicillin beta-lactam
+SRR41376979,RGI lecturas,SFDC-1,sfdc1,cephalosporin
+SRR41376979,RGI contigs,msbA,msba,nitroimidazole antibiotic
+SRR41376979,RGI contigs,leuO,leuo,nucleoside antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI contigs,FosA2,fosa2,phosphonic acid antibiotic
+SRR41376979,RGI contigs,ACT-12,act12,carbapenem; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI contigs,ArnT,arnt,peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,CRP,crp,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam
+SRR41376979,RGI contigs,vanT gene in vanG cluster,vantgeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,tet(Q),tetq,tetracycline antibiotic
+SRR41376979,RGI contigs,vanX gene in vanP cluster,vanxgeneinvanpcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,qacJ,qacj,disinfecting agents and antiseptics
+SRR41376979,RGI contigs,emrR,emrr,fluoroquinolone antibiotic
+SRR41376979,RGI contigs,Klebsiella pneumoniae KpnH,klebsiellapneumoniaekpnh,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; peptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,rsmA,rsma,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41376979,RGI contigs,Pseudomonas aeruginosa soxR,pseudomonasaeruginosasoxr,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI contigs,vanW gene in vanG cluster,vanwgeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,OXA-274,oxa274,carbapenem; penicillin beta-lactam
+SRR41376979,RGI contigs,dfrB10,dfrb10,diaminopyrimidine antibiotic
+SRR41376979,RGI contigs,Klebsiella pneumoniae KpnF,klebsiellapneumoniaekpnf,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,Klebsiella pneumoniae KpnE,klebsiellapneumoniaekpne,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,qacG,qacg,disinfecting agents and antiseptics
+SRR41376979,RGI contigs,marA,mara,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI contigs,adeF,adef,fluoroquinolone antibiotic; tetracycline antibiotic
+SRR41376979,RGI contigs,oqxA,oqxa,fluoroquinolone antibiotic; glycylcycline; tetracycline antibiotic; diaminopyrimidine antibiotic; nitrofuran antibiotic
+SRR41376979,RGI contigs,Shigella flexneri acrA,shigellaflexneriacra,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI contigs,vanG,vang,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,vanW gene in vanI cluster,vanwgeneinvanicluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,vanXY gene in vanG cluster,vanxygeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41376979,RGI contigs,FosA8,fosa8,phosphonic acid antibiotic
+SRR41376979,RGI contigs,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,haemophilusinfluenzaepbp3conferringresistancetobetalactamantibiotics,monobactam; cephalosporin; penicillin beta-lactam
+SRR41376979,RGI contigs,Neisseria gonorrhoeae folP with mutation conferring resistance to sulfonamides,neisseriagonorrhoeaefolpwithmutationconferringresistancetosulfonamides,sulfonamide antibiotic
+SRR41376979,RGI contigs,Escherichia coli UhpT with mutation conferring resistance to fosfomycin,escherichiacoliuhptwithmutationconferringresistancetofosfomycin,phosphonic acid antibiotic
+SRR41376979,RGI contigs,Escherichia coli MarR with mutation associated with multidrug resistance,escherichiacolimarrwithmutationassociatedwithmultidrugresistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41376979,RGI contigs,baeS,baes,aminoglycoside antibiotic; aminocoumarin antibiotic
+SRR41376979,RGI contigs,baeR,baer,aminoglycoside antibiotic; aminocoumarin antibiotic
+SRR41376979,AMRFinderPlus,tet,tet,TETRACYCLINE
+SRR41376979,AMRFinderPlus,fosA2,fosa2,FOSFOMYCIN
+SRR41376979,AMRFinderPlus,blaACT,act,BETA-LACTAM
+SRR41376979,AMRFinderPlus,qnrB19,qnrb19,QUINOLONE
+SRR41376979,AMRFinderPlus,vanT,vant,GLYCOPEPTIDE
+SRR41376979,AMRFinderPlus,bla,bla,BETA-LACTAM
+SRR41376979,AMRFinderPlus,catA,cata,PHENICOL
+SRR41376979,AMRFinderPlus,blaOXA,oxa,BETA-LACTAM
+SRR41376979,AMRFinderPlus,fos,fos,FOSFOMYCIN
+SRR41376979,AMRFinderPlus,lnu(I),lnui,LINCOSAMIDE
+SRR41376979,AMRFinderPlus,dfrB,dfrb,TRIMETHOPRIM
+SRR41376979,AMRFinderPlus,ampC,ampc,BETA-LACTAM
+SRR41376979,AMRFinderPlus,cxpE,cxpe,PHENICOL
+SRR41376979,AMRFinderPlus,mph,mph,MACROLIDE
+SRR41376979,AMRFinderPlus,oqxB,oqxb,NITROFURAN/PHENICOL/QUINOLONE/TETRACYCLINE
+SRR41376979,AMRFinderPlus,oqxA,oqxa,NITROFURAN/PHENICOL/QUINOLONE/TETRACYCLINE
+SRR41599513,RGI lecturas,msrE,msre,macrolide antibiotic; streptogramin antibiotic
+SRR41599513,RGI lecturas,catP,catp,phenicol antibiotic
+SRR41599513,RGI lecturas,dfrA3,dfra3,diaminopyrimidine antibiotic
+SRR41599513,RGI lecturas,EreA2,erea2,macrolide antibiotic
+SRR41599513,RGI lecturas,dfrA5,dfra5,diaminopyrimidine antibiotic
+SRR41599513,RGI lecturas,mphG,mphg,macrolide antibiotic
+SRR41599513,RGI lecturas,MexF,mexf,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41599513,RGI lecturas,MuxB,muxb,macrolide antibiotic; monobactam; tetracycline antibiotic; aminocoumarin antibiotic
+SRR41599513,RGI lecturas,MrmA,mrma,macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic; oxazolidinone antibiotic; phenicol antibiotic
+SRR41599513,RGI lecturas,AxyY,axyy,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; cephalosporin
+SRR41599513,RGI lecturas,rpoB2,rpob2,rifamycin antibiotic
+SRR41599513,RGI lecturas,rsmA,rsma,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic
+SRR41599513,RGI lecturas,IMP-46,imp46,carbapenem; cephalosporin; penicillin beta-lactam
+SRR41599513,RGI lecturas,Bifidobacterium adolescentis rpoB mutants conferring resistance to rifampicin,bifidobacteriumadolescentisrpobmutantsconferringresistancetorifampicin,rifamycin antibiotic
+SRR41599513,RGI lecturas,LnuH,lnuh,lincosamide antibiotic
+SRR41599513,RGI lecturas,mef(C),mefc,macrolide antibiotic; tetracycline antibiotic
+SRR41599513,RGI contigs,vanY gene in vanG cluster,vanygeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41599513,RGI contigs,vanY gene in vanM cluster,vanygeneinvanmcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41599513,RGI contigs,qacJ,qacj,disinfecting agents and antiseptics
+SRR41599513,RGI contigs,vanT gene in vanG cluster,vantgeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41599513,RGI contigs,vanY gene in vanB cluster,vanygeneinvanbcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41599513,RGI contigs,qacG,qacg,disinfecting agents and antiseptics
+SRR41599513,RGI contigs,vanY gene in vanA cluster,vanygeneinvanacluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41599513,RGI contigs,Mycobacterium tuberculosis rpsL mutations conferring resistance to streptomycin,mycobacteriumtuberculosisrpslmutationsconferringresistancetostreptomycin,aminoglycoside antibiotic
+SRR41599513,RGI contigs,Neisseria gonorrhoeae folP with mutation conferring resistance to sulfonamides,neisseriagonorrhoeaefolpwithmutationconferringresistancetosulfonamides,sulfonamide antibiotic
+SRR41599513,AMRFinderPlus,mph(G),mphg,MACROLIDE
+SRR41599514,RGI lecturas,FomA,foma,phosphonic acid antibiotic
+SRR41599514,RGI lecturas,dfrA3,dfra3,diaminopyrimidine antibiotic
+SRR41599514,RGI lecturas,RbpA,rbpa,rifamycin antibiotic
+SRR41599514,RGI lecturas,MexW,mexw,macrolide antibiotic; fluoroquinolone antibiotic; tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics
+SRR41599514,RGI lecturas,efpA,efpa,rifamycin antibiotic; isoniazid-like antibiotic
+SRR41599514,RGI lecturas,MuxB,muxb,macrolide antibiotic; monobactam; tetracycline antibiotic; aminocoumarin antibiotic
+SRR41599514,RGI lecturas,rpoB2,rpob2,rifamycin antibiotic
+SRR41599514,RGI lecturas,qacEdelta1,qacedelta1,disinfecting agents and antiseptics
+SRR41599514,RGI lecturas,Bifidobacterium adolescentis rpoB mutants conferring resistance to rifampicin,bifidobacteriumadolescentisrpobmutantsconferringresistancetorifampicin,rifamycin antibiotic
+SRR41599514,RGI lecturas,putative nickel/cobalt transporter,putativenickelcobalttransporter,fluoroquinolone antibiotic; aminoglycoside antibiotic; isoniazid-like antibiotic
+SRR41599514,RGI contigs,vanT gene in vanG cluster,vantgeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41599514,RGI contigs,qacJ,qacj,disinfecting agents and antiseptics
+SRR41599514,RGI contigs,adeF,adef,fluoroquinolone antibiotic; tetracycline antibiotic
+SRR41599514,RGI contigs,vanY gene in vanG cluster,vanygeneinvangcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41599514,RGI contigs,vanY gene in vanB cluster,vanygeneinvanbcluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41599514,RGI contigs,vanW gene in vanI cluster,vanwgeneinvanicluster,peptide antibiotic; glycopeptide antibiotic; nonribosomal peptide antibiotics
+SRR41599514,RGI contigs,qacG,qacg,disinfecting agents and antiseptics
+SRR41599514,RGI contigs,Mycobacterium tuberculosis rpoC mutations confer resistance to rifampicin,mycobacteriumtuberculosisrpocmutationsconferresistancetorifampicin,rifamycin antibiotic
+SRR41599514,RGI contigs,Mycobacterium tuberculosis rpsL mutations conferring resistance to streptomycin,mycobacteriumtuberculosisrpslmutationsconferringresistancetostreptomycin,aminoglycoside antibiotic
+SRR41599514,AMRFinderPlus,bla,bla,BETA-LACTAM
+SRR41376979,ARGs-OAP,AAC(6')-Iak,aac6iak,aminoglycoside
+SRR41376979,ARGs-OAP,ANT(6)-Ia,ant6ia,aminoglycoside
+SRR41376979,ARGs-OAP,APH(6)-Id,aph6id,aminoglycoside
+SRR41376979,ARGs-OAP,aad(6),aad6,aminoglycoside
+SRR41376979,ARGs-OAP,aadS,aads,aminoglycoside
+SRR41376979,ARGs-OAP,amrB,amrb,aminoglycoside
+SRR41376979,ARGs-OAP,farA,fara,antibacterial_fatty_acid
+SRR41376979,ARGs-OAP,BahA,baha,bacitracin
+SRR41376979,ARGs-OAP,bacA,baca,bacitracin
+SRR41376979,ARGs-OAP,ACT-12,act12,beta_lactam
+SRR41376979,ARGs-OAP,ACT-22,act22,beta_lactam
+SRR41376979,ARGs-OAP,ACT-28,act28,beta_lactam
+SRR41376979,ARGs-OAP,ACT-29,act29,beta_lactam
+SRR41376979,ARGs-OAP,ACT-9,act9,beta_lactam
+SRR41376979,ARGs-OAP,ADC-68,adc68,beta_lactam
+SRR41376979,ARGs-OAP,AIM-1,aim1,beta_lactam
+SRR41376979,ARGs-OAP,AXC-3,axc3,beta_lactam
+SRR41376979,ARGs-OAP,CAU-1,cau1,beta_lactam
+SRR41376979,ARGs-OAP,CFE-1,cfe1,beta_lactam
+SRR41376979,ARGs-OAP,CMY-100,cmy100,beta_lactam
+SRR41376979,ARGs-OAP,CMY-101,cmy101,beta_lactam
+SRR41376979,ARGs-OAP,CMY-34,cmy34,beta_lactam
+SRR41376979,ARGs-OAP,CMY-59,cmy59,beta_lactam
+SRR41376979,ARGs-OAP,CMY-70,cmy70,beta_lactam
+SRR41376979,ARGs-OAP,CPS-1,cps1,beta_lactam
+SRR41376979,ARGs-OAP,Klebsiella pneumoniae OmpK37,klebsiellapneumoniaeompk37,beta_lactam
+SRR41376979,ARGs-OAP,L1 beta-lactamase,l1betalactamase,beta_lactam
+SRR41376979,ARGs-OAP,LUS-1,lus1,beta_lactam
+SRR41376979,ARGs-OAP,MIR-12,mir12,beta_lactam
+SRR41376979,ARGs-OAP,OXA-274,oxa274,beta_lactam
+SRR41376979,ARGs-OAP,OXA-275,oxa275,beta_lactam
+SRR41376979,ARGs-OAP,OXA-724,oxa724,beta_lactam
+SRR41376979,ARGs-OAP,PAU-1,pau1,beta_lactam
+SRR41376979,ARGs-OAP,PLA-2a,pla2a,beta_lactam
+SRR41376979,ARGs-OAP,PLA-6,pla6,beta_lactam
+SRR41376979,ARGs-OAP,RAHN-2,rahn2,beta_lactam
+SRR41376979,ARGs-OAP,Rm3,rm3,beta_lactam
+SRR41376979,ARGs-OAP,Yrc-1,yrc1,beta_lactam
+SRR41376979,ARGs-OAP,y56,y56,beta_lactam
+SRR41376979,ARGs-OAP,Lactobacillus reuteri cat-TC,lactobacillusreutericattc,chloramphenicol
+SRR41376979,ARGs-OAP,catB8,catb8,chloramphenicol
+SRR41376979,ARGs-OAP,catI,cati,chloramphenicol
+SRR41376979,ARGs-OAP,cmx,cmx,chloramphenicol
+SRR41376979,ARGs-OAP,Brucella suis mprF,brucellasuismprf,defensin
+SRR41376979,ARGs-OAP,floR,flor,florfenicol
+SRR41376979,ARGs-OAP,FosA,fosa,fosfomycin
+SRR41376979,ARGs-OAP,FosA2,fosa2,fosfomycin
+SRR41376979,ARGs-OAP,FosA6,fosa6,fosfomycin
+SRR41376979,ARGs-OAP,FosX,fosx,fosfomycin
+SRR41376979,ARGs-OAP,LpeB,lpeb,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,lmrD,lmrd,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,lnu(H),lnuh,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,lsa(A),lsaa,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,lsa(B),lsab,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,macA,maca,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,macB,macb,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,mef(B),mefb,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,mef(En2),mefen2,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,mel,mel,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,vat(B),vatb,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,vat(F),vatf,macrolide-lincosamide-streptogramin
+SRR41376979,ARGs-OAP,Acinetobacter baumannii AmvA,acinetobacterbaumanniiamva,multidrug
+SRR41376979,ARGs-OAP,Enterobacter cloacae acrA,enterobactercloacaeacra,multidrug
+SRR41376979,ARGs-OAP,Escherichia coli acrA,escherichiacoliacra,multidrug
+SRR41376979,ARGs-OAP,Escherichia coli mdfA,escherichiacolimdfa,multidrug
+SRR41376979,ARGs-OAP,Klebsiella pneumoniae KpnH,klebsiellapneumoniaekpnh,multidrug
+SRR41376979,ARGs-OAP,Klebsiella pneumoniae acrA,klebsiellapneumoniaeacra,multidrug
+SRR41376979,ARGs-OAP,MexA,mexa,multidrug
+SRR41376979,ARGs-OAP,MexB,mexb,multidrug
+SRR41376979,ARGs-OAP,MexC,mexc,multidrug
+SRR41376979,ARGs-OAP,MexD,mexd,multidrug
+SRR41376979,ARGs-OAP,MexE,mexe,multidrug
+SRR41376979,ARGs-OAP,MexF,mexf,multidrug
+SRR41376979,ARGs-OAP,MuxA,muxa,multidrug
+SRR41376979,ARGs-OAP,MuxB,muxb,multidrug
+SRR41376979,ARGs-OAP,MuxC,muxc,multidrug
+SRR41376979,ARGs-OAP,OpmH,opmh,multidrug
+SRR41376979,ARGs-OAP,OprJ,oprj,multidrug
+SRR41376979,ARGs-OAP,OprM,oprm,multidrug
+SRR41376979,ARGs-OAP,OprN,oprn,multidrug
+SRR41376979,ARGs-OAP,Other_major_facilitator_superfamily_transporter,othermajorfacilitatorsuperfamilytransporter,multidrug
+SRR41376979,ARGs-OAP,ParS,pars,multidrug
+SRR41376979,ARGs-OAP,PmpM,pmpm,multidrug
+SRR41376979,ARGs-OAP,RanA,rana,multidrug
+SRR41376979,ARGs-OAP,RanB,ranb,multidrug
+SRR41376979,ARGs-OAP,abeM,abem,multidrug
+SRR41376979,ARGs-OAP,abeS,abes,multidrug
+SRR41376979,ARGs-OAP,acrE,acre,multidrug
+SRR41376979,ARGs-OAP,acrF,acrf,multidrug
+SRR41376979,ARGs-OAP,adeF,adef,multidrug
+SRR41376979,ARGs-OAP,adeI,adei,multidrug
+SRR41376979,ARGs-OAP,bpeF,bpef,multidrug
+SRR41376979,ARGs-OAP,ceoB,ceob,multidrug
+SRR41376979,ARGs-OAP,efrB,efrb,multidrug
+SRR41376979,ARGs-OAP,emrA,emra,multidrug
+SRR41376979,ARGs-OAP,emrB,emrb,multidrug
+SRR41376979,ARGs-OAP,emrD,emrd,multidrug
+SRR41376979,ARGs-OAP,mdsB,mdsb,multidrug
+SRR41376979,ARGs-OAP,mdtE,mdte,multidrug
+SRR41376979,ARGs-OAP,mdtF,mdtf,multidrug
+SRR41376979,ARGs-OAP,mdtH,mdth,multidrug
+SRR41376979,ARGs-OAP,mdtK,mdtk,multidrug
+SRR41376979,ARGs-OAP,mdtL,mdtl,multidrug
+SRR41376979,ARGs-OAP,mdtM,mdtm,multidrug
+SRR41376979,ARGs-OAP,mexJ,mexj,multidrug
+SRR41376979,ARGs-OAP,mexK,mexk,multidrug
+SRR41376979,ARGs-OAP,mexN,mexn,multidrug
+SRR41376979,ARGs-OAP,mexP,mexp,multidrug
+SRR41376979,ARGs-OAP,mexQ,mexq,multidrug
+SRR41376979,ARGs-OAP,mexW,mexw,multidrug
+SRR41376979,ARGs-OAP,msbA,msba,multidrug
+SRR41376979,ARGs-OAP,mtrD,mtrd,multidrug
+SRR41376979,ARGs-OAP,opmE,opme,multidrug
+SRR41376979,ARGs-OAP,oprA,opra,multidrug
+SRR41376979,ARGs-OAP,oprC,oprc,multidrug
+SRR41376979,ARGs-OAP,oqxA,oqxa,multidrug
+SRR41376979,ARGs-OAP,oqxB,oqxb,multidrug
+SRR41376979,ARGs-OAP,patB,patb,multidrug
+SRR41376979,ARGs-OAP,sdeY,sdey,multidrug
+SRR41376979,ARGs-OAP,smeE,smee,multidrug
+SRR41376979,ARGs-OAP,tolC,tolc,multidrug
+SRR41376979,ARGs-OAP,Bifidobacteria intrinsic ileS conferring resistance to mupirocin,bifidobacteriaintrinsicilesconferringresistancetomupirocin,mupirocin
+SRR41376979,ARGs-OAP,mupB,mupb,mupirocin
+SRR41376979,ARGs-OAP,ArnT,arnt,other_peptide_antibiotics
+SRR41376979,ARGs-OAP,microcin efflux pumu gene yojI,microcineffluxpumugeneyoji,other_peptide_antibiotics
+SRR41376979,ARGs-OAP,TaeA,taea,pleuromutilin_tiamulin
+SRR41376979,ARGs-OAP,arnA,arna,polymyxin
+SRR41376979,ARGs-OAP,eptA,epta,polymyxin
+SRR41376979,ARGs-OAP,mcr-10.1,mcr101,polymyxin
+SRR41376979,ARGs-OAP,mcr-8.1,mcr81,polymyxin
+SRR41376979,ARGs-OAP,pmrF,pmrf,polymyxin
+SRR41376979,ARGs-OAP,rosA,rosa,polymyxin
+SRR41376979,ARGs-OAP,rosB,rosb,polymyxin
+SRR41376979,ARGs-OAP,ugd,ugd,polymyxin
+SRR41376979,ARGs-OAP,Acinetobacter baumannii AbaQ,acinetobacterbaumanniiabaq,quinolone
+SRR41376979,ARGs-OAP,QepA2,qepa2,quinolone
+SRR41376979,ARGs-OAP,QnrB11,qnrb11,quinolone
+SRR41376979,ARGs-OAP,QnrB19,qnrb19,quinolone
+SRR41376979,ARGs-OAP,QnrB21,qnrb21,quinolone
+SRR41376979,ARGs-OAP,QnrB28,qnrb28,quinolone
+SRR41376979,ARGs-OAP,QnrB3,qnrb3,quinolone
+SRR41376979,ARGs-OAP,QnrB30,qnrb30,quinolone
+SRR41376979,ARGs-OAP,QnrB37,qnrb37,quinolone
+SRR41376979,ARGs-OAP,QnrB5,qnrb5,quinolone
+SRR41376979,ARGs-OAP,QnrB50,qnrb50,quinolone
+SRR41376979,ARGs-OAP,QnrB54,qnrb54,quinolone
+SRR41376979,ARGs-OAP,QnrB61,qnrb61,quinolone
+SRR41376979,ARGs-OAP,QnrB70,qnrb70,quinolone
+SRR41376979,ARGs-OAP,QnrB71,qnrb71,quinolone
+SRR41376979,ARGs-OAP,QnrB8,qnrb8,quinolone
+SRR41376979,ARGs-OAP,QnrD1,qnrd1,quinolone
+SRR41376979,ARGs-OAP,norA,nora,quinolone
+SRR41376979,ARGs-OAP,qepA,qepa,quinolone
+SRR41376979,ARGs-OAP,arr-3,arr3,rifamycin
+SRR41376979,ARGs-OAP,rphB,rphb,rifamycin
+SRR41376979,ARGs-OAP,sul2,sul2,sulfonamide
+SRR41376979,ARGs-OAP,tet(34),tet34,tetracycline
+SRR41376979,ARGs-OAP,tet(36),tet36,tetracycline
+SRR41376979,ARGs-OAP,tet(41),tet41,tetracycline
+SRR41376979,ARGs-OAP,tet(G),tetg,tetracycline
+SRR41376979,ARGs-OAP,tet(Q),tetq,tetracycline
+SRR41376979,ARGs-OAP,tet(T),tett,tetracycline
+SRR41376979,ARGs-OAP,tet(W),tetw,tetracycline
+SRR41376979,ARGs-OAP,tetA,teta,tetracycline
+SRR41376979,ARGs-OAP,dfrA19,dfra19,trimethoprim
+SRR41376979,ARGs-OAP,dfrB3,dfrb3,trimethoprim
+SRR41376979,ARGs-OAP,dfrB5,dfrb5,trimethoprim
+SRR41376979,ARGs-OAP,dfrC,dfrc,trimethoprim
+SRR41376979,ARGs-OAP,vanG,vang,vancomycin
+SRR41376980,ARGs-OAP,AAC(3)-IIe,aac3iie,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(3)-Ib,aac3ib,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-33,aac633,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-I30,aac6i30,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-IIa,aac6iia,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-IIc,aac6iic,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-Ib',aac6ib,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-Ib-Hangzhou,aac6ibhangzhou,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-Ib-Suzhou,aac6ibsuzhou,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-Ib-cr,aac6ibcr,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-Ib10,aac6ib10,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-Ib11,aac6ib11,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-Ib7,aac6ib7,aminoglycoside
+SRR41376980,ARGs-OAP,AAC(6')-Il,aac6il,aminoglycoside
+SRR41376980,ARGs-OAP,ANT(2'')-Ia,ant2ia,aminoglycoside
+SRR41376980,ARGs-OAP,ANT(6)-Ia,ant6ia,aminoglycoside
+SRR41376980,ARGs-OAP,APH(3'')-Ib,aph3ib,aminoglycoside
+SRR41376980,ARGs-OAP,APH(3')-IIIa,aph3iiia,aminoglycoside
+SRR41376980,ARGs-OAP,APH(6)-Id,aph6id,aminoglycoside
+SRR41376980,ARGs-OAP,aad(6),aad6,aminoglycoside
+SRR41376980,ARGs-OAP,aadA,aada,aminoglycoside
+SRR41376980,ARGs-OAP,aadA11,aada11,aminoglycoside
+SRR41376980,ARGs-OAP,aadA12,aada12,aminoglycoside
+SRR41376980,ARGs-OAP,aadA13,aada13,aminoglycoside
+SRR41376980,ARGs-OAP,aadA17,aada17,aminoglycoside
+SRR41376980,ARGs-OAP,aadA2,aada2,aminoglycoside
+SRR41376980,ARGs-OAP,aadA21,aada21,aminoglycoside
+SRR41376980,ARGs-OAP,aadA22,aada22,aminoglycoside
+SRR41376980,ARGs-OAP,aadA23,aada23,aminoglycoside
+SRR41376980,ARGs-OAP,aadA24,aada24,aminoglycoside
+SRR41376980,ARGs-OAP,aadA3,aada3,aminoglycoside
+SRR41376980,ARGs-OAP,aadA5,aada5,aminoglycoside
+SRR41376980,ARGs-OAP,aadA6,aada6,aminoglycoside
+SRR41376980,ARGs-OAP,aadA6/aadA10,aada6aada10,aminoglycoside
+SRR41376980,ARGs-OAP,aadA7,aada7,aminoglycoside
+SRR41376980,ARGs-OAP,aadA8,aada8,aminoglycoside
+SRR41376980,ARGs-OAP,aadS,aads,aminoglycoside
+SRR41376980,ARGs-OAP,amrB,amrb,aminoglycoside
+SRR41376980,ARGs-OAP,bacA,baca,bacitracin
+SRR41376980,ARGs-OAP,AER-1,aer1,beta_lactam
+SRR41376980,ARGs-OAP,BEL-1,bel1,beta_lactam
+SRR41376980,ARGs-OAP,BEL-3,bel3,beta_lactam
+SRR41376980,ARGs-OAP,CARB-4,carb4,beta_lactam
+SRR41376980,ARGs-OAP,CARB-7,carb7,beta_lactam
+SRR41376980,ARGs-OAP,CARB-9,carb9,beta_lactam
+SRR41376980,ARGs-OAP,CfxA2,cfxa2,beta_lactam
+SRR41376980,ARGs-OAP,CfxA5,cfxa5,beta_lactam
+SRR41376980,ARGs-OAP,FOX-4,fox4,beta_lactam
+SRR41376980,ARGs-OAP,FOX-7,fox7,beta_lactam
+SRR41376980,ARGs-OAP,GES-11,ges11,beta_lactam
+SRR41376980,ARGs-OAP,GES-12,ges12,beta_lactam
+SRR41376980,ARGs-OAP,GES-14,ges14,beta_lactam
+SRR41376980,ARGs-OAP,GES-15,ges15,beta_lactam
+SRR41376980,ARGs-OAP,GES-17,ges17,beta_lactam
+SRR41376980,ARGs-OAP,GES-19,ges19,beta_lactam
+SRR41376980,ARGs-OAP,GES-20,ges20,beta_lactam
+SRR41376980,ARGs-OAP,GES-4,ges4,beta_lactam
+SRR41376980,ARGs-OAP,GES-5,ges5,beta_lactam
+SRR41376980,ARGs-OAP,LCR-1,lcr1,beta_lactam
+SRR41376980,ARGs-OAP,Laribacter hongkongensis ampC beta-lactamase,laribacterhongkongensisampcbetalactamase,beta_lactam
+SRR41376980,ARGs-OAP,NPS-1,nps1,beta_lactam
+SRR41376980,ARGs-OAP,OCH-3,och3,beta_lactam
+SRR41376980,ARGs-OAP,OXA-1,oxa1,beta_lactam
+SRR41376980,ARGs-OAP,OXA-10,oxa10,beta_lactam
+SRR41376980,ARGs-OAP,OXA-118,oxa118,beta_lactam
+SRR41376980,ARGs-OAP,OXA-119,oxa119,beta_lactam
+SRR41376980,ARGs-OAP,OXA-129,oxa129,beta_lactam
+SRR41376980,ARGs-OAP,OXA-140,oxa140,beta_lactam
+SRR41376980,ARGs-OAP,OXA-15,oxa15,beta_lactam
+SRR41376980,ARGs-OAP,OXA-198,oxa198,beta_lactam
+SRR41376980,ARGs-OAP,OXA-2,oxa2,beta_lactam
+SRR41376980,ARGs-OAP,OXA-20,oxa20,beta_lactam
+SRR41376980,ARGs-OAP,OXA-205,oxa205,beta_lactam
+SRR41376980,ARGs-OAP,OXA-209,oxa209,beta_lactam
+SRR41376980,ARGs-OAP,OXA-21,oxa21,beta_lactam
+SRR41376980,ARGs-OAP,OXA-211,oxa211,beta_lactam
+SRR41376980,ARGs-OAP,OXA-226,oxa226,beta_lactam
+SRR41376980,ARGs-OAP,OXA-232,oxa232,beta_lactam
+SRR41376980,ARGs-OAP,OXA-244,oxa244,beta_lactam
+SRR41376980,ARGs-OAP,OXA-296,oxa296,beta_lactam
+SRR41376980,ARGs-OAP,OXA-33,oxa33,beta_lactam
+SRR41376980,ARGs-OAP,OXA-34,oxa34,beta_lactam
+SRR41376980,ARGs-OAP,OXA-347,oxa347,beta_lactam
+SRR41376980,ARGs-OAP,OXA-36,oxa36,beta_lactam
+SRR41376980,ARGs-OAP,OXA-373,oxa373,beta_lactam
+SRR41376980,ARGs-OAP,OXA-436,oxa436,beta_lactam
+SRR41376980,ARGs-OAP,OXA-439,oxa439,beta_lactam
+SRR41376980,ARGs-OAP,OXA-46,oxa46,beta_lactam
+SRR41376980,ARGs-OAP,OXA-53,oxa53,beta_lactam
+SRR41376980,ARGs-OAP,OXA-535,oxa535,beta_lactam
+SRR41376980,ARGs-OAP,OXA-54,oxa54,beta_lactam
+SRR41376980,ARGs-OAP,Other class A beta-lactamase,otherclassabetalactamase,beta_lactam
+SRR41376980,ARGs-OAP,PAU-1,pau1,beta_lactam
+SRR41376980,ARGs-OAP,PER-2,per2,beta_lactam
+SRR41376980,ARGs-OAP,RCP-1,rcp1,beta_lactam
+SRR41376980,ARGs-OAP,RSD2-1,rsd21,beta_lactam
+SRR41376980,ARGs-OAP,RSD2-2,rsd22,beta_lactam
+SRR41376980,ARGs-OAP,Rhodobacter sphaeroides ampC,rhodobactersphaeroidesampc,beta_lactam
+SRR41376980,ARGs-OAP,TEM-1,tem1,beta_lactam
+SRR41376980,ARGs-OAP,TEM-117,tem117,beta_lactam
+SRR41376980,ARGs-OAP,TEM-193,tem193,beta_lactam
+SRR41376980,ARGs-OAP,TLA-1,tla1,beta_lactam
+SRR41376980,ARGs-OAP,TLA-2,tla2,beta_lactam
+SRR41376980,ARGs-OAP,TLA-3,tla3,beta_lactam
+SRR41376980,ARGs-OAP,VEB-1,veb1,beta_lactam
+SRR41376980,ARGs-OAP,VIM-1,vim1,beta_lactam
+SRR41376980,ARGs-OAP,cepA,cepa,beta_lactam
+SRR41376980,ARGs-OAP,Campylobacter coli chloramphenicol acetyltransferase,campylobactercolichloramphenicolacetyltransferase,chloramphenicol
+SRR41376980,ARGs-OAP,Salmonella enterica cmlA,salmonellaentericacmla,chloramphenicol
+SRR41376980,ARGs-OAP,catB11,catb11,chloramphenicol
+SRR41376980,ARGs-OAP,catB2,catb2,chloramphenicol
+SRR41376980,ARGs-OAP,catB3,catb3,chloramphenicol
+SRR41376980,ARGs-OAP,catI,cati,chloramphenicol
+SRR41376980,ARGs-OAP,catII from Escherichia coli K-12,catiifromescherichiacolik12,chloramphenicol
+SRR41376980,ARGs-OAP,catQ,catq,chloramphenicol
+SRR41376980,ARGs-OAP,cmlA4,cmla4,chloramphenicol
+SRR41376980,ARGs-OAP,cmlA5,cmla5,chloramphenicol
+SRR41376980,ARGs-OAP,cmlA8,cmla8,chloramphenicol
+SRR41376980,ARGs-OAP,cmlB1,cmlb1,chloramphenicol
+SRR41376980,ARGs-OAP,floR,flor,florfenicol
+SRR41376980,ARGs-OAP,Acinetobacter baumannii AbaF,acinetobacterbaumanniiabaf,fosfomycin
+SRR41376980,ARGs-OAP,FosX,fosx,fosfomycin
+SRR41376980,ARGs-OAP,LlmA 23S ribosomal RNA methyltransferase,llma23sribosomalrnamethyltransferase,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,LpeB,lpeb,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,ere(A),erea,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,ere(B),ereb,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,ere(D),ered,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,ereA2,erea2,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,erm(35),erm35,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,erm(A),erma,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,erm(B),ermb,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,erm(F),ermf,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,linG,ling,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,lnu(B),lnub,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,lnu(C),lnuc,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,lnu(D),lnud,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,lnu(F),lnuf,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,lnu(H),lnuh,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,lsa(B),lsab,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,lsa(E),lsae,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,macA,maca,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,macB,macb,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,mef(B),mefb,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,mef(C),mefc,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,mef(En2),mefen2,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,mel,mel,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,mph(A),mpha,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,mph(B),mphb,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,mph(F),mphf,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,mph(G),mphg,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,poxtA,poxta,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,vat(B),vatb,macrolide-lincosamide-streptogramin
+SRR41376980,ARGs-OAP,Escherichia coli acrA,escherichiacoliacra,multidrug
+SRR41376980,ARGs-OAP,MexB,mexb,multidrug
+SRR41376980,ARGs-OAP,MexC,mexc,multidrug
+SRR41376980,ARGs-OAP,MexD,mexd,multidrug
+SRR41376980,ARGs-OAP,MexE,mexe,multidrug
+SRR41376980,ARGs-OAP,MexF,mexf,multidrug
+SRR41376980,ARGs-OAP,MuxB,muxb,multidrug
+SRR41376980,ARGs-OAP,MuxC,muxc,multidrug
+SRR41376980,ARGs-OAP,OpmB,opmb,multidrug
+SRR41376980,ARGs-OAP,OpmH,opmh,multidrug
+SRR41376980,ARGs-OAP,OprJ,oprj,multidrug
+SRR41376980,ARGs-OAP,OprM,oprm,multidrug
+SRR41376980,ARGs-OAP,OprN,oprn,multidrug
+SRR41376980,ARGs-OAP,Other_major_facilitator_superfamily_transporter,othermajorfacilitatorsuperfamilytransporter,multidrug
+SRR41376980,ARGs-OAP,PmpM,pmpm,multidrug
+SRR41376980,ARGs-OAP,RanA,rana,multidrug
+SRR41376980,ARGs-OAP,RanB,ranb,multidrug
+SRR41376980,ARGs-OAP,abeS,abes,multidrug
+SRR41376980,ARGs-OAP,acrE,acre,multidrug
+SRR41376980,ARGs-OAP,acrF,acrf,multidrug
+SRR41376980,ARGs-OAP,adeF,adef,multidrug
+SRR41376980,ARGs-OAP,bpeF,bpef,multidrug
+SRR41376980,ARGs-OAP,ceoB,ceob,multidrug
+SRR41376980,ARGs-OAP,efrB,efrb,multidrug
+SRR41376980,ARGs-OAP,emeA,emea,multidrug
+SRR41376980,ARGs-OAP,emrA,emra,multidrug
+SRR41376980,ARGs-OAP,emrB,emrb,multidrug
+SRR41376980,ARGs-OAP,emrD,emrd,multidrug
+SRR41376980,ARGs-OAP,emrK,emrk,multidrug
+SRR41376980,ARGs-OAP,mdsB,mdsb,multidrug
+SRR41376980,ARGs-OAP,mdtE,mdte,multidrug
+SRR41376980,ARGs-OAP,mdtF,mdtf,multidrug
+SRR41376980,ARGs-OAP,mdtH,mdth,multidrug
+SRR41376980,ARGs-OAP,mdtK,mdtk,multidrug
+SRR41376980,ARGs-OAP,mdtL,mdtl,multidrug
+SRR41376980,ARGs-OAP,mdtM,mdtm,multidrug
+SRR41376980,ARGs-OAP,mdtN,mdtn,multidrug
+SRR41376980,ARGs-OAP,mdtO,mdto,multidrug
+SRR41376980,ARGs-OAP,mdtP,mdtp,multidrug
+SRR41376980,ARGs-OAP,mexJ,mexj,multidrug
+SRR41376980,ARGs-OAP,mexK,mexk,multidrug
+SRR41376980,ARGs-OAP,mexN,mexn,multidrug
+SRR41376980,ARGs-OAP,mexW,mexw,multidrug
+SRR41376980,ARGs-OAP,msbA,msba,multidrug
+SRR41376980,ARGs-OAP,mtrD,mtrd,multidrug
+SRR41376980,ARGs-OAP,oprA,opra,multidrug
+SRR41376980,ARGs-OAP,oprC,oprc,multidrug
+SRR41376980,ARGs-OAP,qacE,qace,multidrug
+SRR41376980,ARGs-OAP,qacEdelta1,qacedelta1,multidrug
+SRR41376980,ARGs-OAP,qacH,qach,multidrug
+SRR41376980,ARGs-OAP,sdeY,sdey,multidrug
+SRR41376980,ARGs-OAP,smeD,smed,multidrug
+SRR41376980,ARGs-OAP,smeE,smee,multidrug
+SRR41376980,ARGs-OAP,smeF,smef,multidrug
+SRR41376980,ARGs-OAP,tolC,tolc,multidrug
+SRR41376980,ARGs-OAP,mupB,mupb,mupirocin
+SRR41376980,ARGs-OAP,novA,nova,novobiocin
+SRR41376980,ARGs-OAP,microcin efflux pumu gene yojI,microcineffluxpumugeneyoji,other_peptide_antibiotics
+SRR41376980,ARGs-OAP,TaeA,taea,pleuromutilin_tiamulin
+SRR41376980,ARGs-OAP,ICR-Mo,icrmo,polymyxin
+SRR41376980,ARGs-OAP,arnA,arna,polymyxin
+SRR41376980,ARGs-OAP,eptA,epta,polymyxin
+SRR41376980,ARGs-OAP,mcr-4.1,mcr41,polymyxin
+SRR41376980,ARGs-OAP,mcr-4.2,mcr42,polymyxin
+SRR41376980,ARGs-OAP,mcr-4.3,mcr43,polymyxin
+SRR41376980,ARGs-OAP,mcr-4.4,mcr44,polymyxin
+SRR41376980,ARGs-OAP,mcr-4.5,mcr45,polymyxin
+SRR41376980,ARGs-OAP,mcr-5.1,mcr51,polymyxin
+SRR41376980,ARGs-OAP,mcr-7.1,mcr71,polymyxin
+SRR41376980,ARGs-OAP,pmrF,pmrf,polymyxin
+SRR41376980,ARGs-OAP,rosA,rosa,polymyxin
+SRR41376980,ARGs-OAP,rosB,rosb,polymyxin
+SRR41376980,ARGs-OAP,ugd,ugd,polymyxin
+SRR41376980,ARGs-OAP,QnrB54,qnrb54,quinolone
+SRR41376980,ARGs-OAP,QnrVC1,qnrvc1,quinolone
+SRR41376980,ARGs-OAP,QnrVC3,qnrvc3,quinolone
+SRR41376980,ARGs-OAP,QnrVC6,qnrvc6,quinolone
+SRR41376980,ARGs-OAP,arr-2,arr2,rifamycin
+SRR41376980,ARGs-OAP,arr-3,arr3,rifamycin
+SRR41376980,ARGs-OAP,rphA,rpha,rifamycin
+SRR41376980,ARGs-OAP,rphB,rphb,rifamycin
+SRR41376980,ARGs-OAP,sul1,sul1,sulfonamide
+SRR41376980,ARGs-OAP,sul2,sul2,sulfonamide
+SRR41376980,ARGs-OAP,tet(32),tet32,tetracycline
+SRR41376980,ARGs-OAP,tet(36),tet36,tetracycline
+SRR41376980,ARGs-OAP,tet(37),tet37,tetracycline
+SRR41376980,ARGs-OAP,tet(39),tet39,tetracycline
+SRR41376980,ARGs-OAP,tet(40),tet40,tetracycline
+SRR41376980,ARGs-OAP,tet(44),tet44,tetracycline
+SRR41376980,ARGs-OAP,tet(62),tet62,tetracycline
+SRR41376980,ARGs-OAP,tet(A),teta,tetracycline
+SRR41376980,ARGs-OAP,tet(B),tetb,tetracycline
+SRR41376980,ARGs-OAP,tet(C),tetc,tetracycline
+SRR41376980,ARGs-OAP,tet(G),tetg,tetracycline
+SRR41376980,ARGs-OAP,tet(M),tetm,tetracycline
+SRR41376980,ARGs-OAP,tet(O),teto,tetracycline
+SRR41376980,ARGs-OAP,tet(Q),tetq,tetracycline
+SRR41376980,ARGs-OAP,tet(S),tets,tetracycline
+SRR41376980,ARGs-OAP,tet(W),tetw,tetracycline
+SRR41376980,ARGs-OAP,tet(X),tetx,tetracycline
+SRR41376980,ARGs-OAP,tet(X3),tetx3,tetracycline
+SRR41376980,ARGs-OAP,tetA(P),tetap,tetracycline
+SRR41376980,ARGs-OAP,tetB(P),tetbp,tetracycline
+SRR41376980,ARGs-OAP,tetX2,tetx2,tetracycline
+SRR41376980,ARGs-OAP,dfrA1,dfra1,trimethoprim
+SRR41376980,ARGs-OAP,dfrA15,dfra15,trimethoprim
+SRR41376980,ARGs-OAP,dfrA21,dfra21,trimethoprim
+SRR41376980,ARGs-OAP,dfrA3,dfra3,trimethoprim
+SRR41376980,ARGs-OAP,dfrA6,dfra6,trimethoprim
+SRR41376980,ARGs-OAP,dfrB2,dfrb2,trimethoprim
+SRR41376980,ARGs-OAP,dfrB3,dfrb3,trimethoprim
+SRR41599513,ARGs-OAP,bacA,baca,bacitracin
+SRR41599513,ARGs-OAP,bcrA,bcra,bacitracin
+SRR41599513,ARGs-OAP,OXA-209,oxa209,beta_lactam
+SRR41599513,ARGs-OAP,ere(A),erea,macrolide-lincosamide-streptogramin
+SRR41599513,ARGs-OAP,lnu(H),lnuh,macrolide-lincosamide-streptogramin
+SRR41599513,ARGs-OAP,macB,macb,macrolide-lincosamide-streptogramin
+SRR41599513,ARGs-OAP,mef(C),mefc,macrolide-lincosamide-streptogramin
+SRR41599513,ARGs-OAP,mph(G),mphg,macrolide-lincosamide-streptogramin
+SRR41599513,ARGs-OAP,ole(C),olec,macrolide-lincosamide-streptogramin
+SRR41599513,ARGs-OAP,MexB,mexb,multidrug
+SRR41599513,ARGs-OAP,MexF,mexf,multidrug
+SRR41599513,ARGs-OAP,MuxB,muxb,multidrug
+SRR41599513,ARGs-OAP,MuxC,muxc,multidrug
+SRR41599513,ARGs-OAP,RanA,rana,multidrug
+SRR41599513,ARGs-OAP,RanB,ranb,multidrug
+SRR41599513,ARGs-OAP,acrF,acrf,multidrug
+SRR41599513,ARGs-OAP,bpeF,bpef,multidrug
+SRR41599513,ARGs-OAP,efrB,efrb,multidrug
+SRR41599513,ARGs-OAP,mexK,mexk,multidrug
+SRR41599513,ARGs-OAP,mexN,mexn,multidrug
+SRR41599513,ARGs-OAP,mexW,mexw,multidrug
+SRR41599513,ARGs-OAP,msbA,msba,multidrug
+SRR41599513,ARGs-OAP,mtrD,mtrd,multidrug
+SRR41599513,ARGs-OAP,smeE,smee,multidrug
+SRR41599513,ARGs-OAP,Bifidobacteria intrinsic ileS conferring resistance to mupirocin,bifidobacteriaintrinsicilesconferringresistancetomupirocin,mupirocin
+SRR41599513,ARGs-OAP,mupB,mupb,mupirocin
+SRR41599513,ARGs-OAP,novA,nova,novobiocin
+SRR41599513,ARGs-OAP,rosA,rosa,polymyxin
+SRR41599513,ARGs-OAP,rosB,rosb,polymyxin
+SRR41599513,ARGs-OAP,ugd,ugd,polymyxin
+SRR41599513,ARGs-OAP,tetA(48),teta48,tetracycline
+SRR41599513,ARGs-OAP,DfrA36,dfra36,trimethoprim
+SRR41599513,ARGs-OAP,DfrA38,dfra38,trimethoprim
+SRR41599513,ARGs-OAP,dfrB6,dfrb6,trimethoprim
+SRR41599514,ARGs-OAP,AAC(2')-Ic,aac2ic,aminoglycoside
+SRR41599514,ARGs-OAP,bacA,baca,bacitracin
+SRR41599514,ARGs-OAP,bcrA,bcra,bacitracin
+SRR41599514,ARGs-OAP,MYO-1,myo1,beta_lactam
+SRR41599514,ARGs-OAP,macB,macb,macrolide-lincosamide-streptogramin
+SRR41599514,ARGs-OAP,ole(C),olec,macrolide-lincosamide-streptogramin
+SRR41599514,ARGs-OAP,MexB,mexb,multidrug
+SRR41599514,ARGs-OAP,MexD,mexd,multidrug
+SRR41599514,ARGs-OAP,MexF,mexf,multidrug
+SRR41599514,ARGs-OAP,MuxB,muxb,multidrug
+SRR41599514,ARGs-OAP,RanA,rana,multidrug
+SRR41599514,ARGs-OAP,RanB,ranb,multidrug
+SRR41599514,ARGs-OAP,acrF,acrf,multidrug
+SRR41599514,ARGs-OAP,efpA,efpa,multidrug
+SRR41599514,ARGs-OAP,efrB,efrb,multidrug
+SRR41599514,ARGs-OAP,mexK,mexk,multidrug
+SRR41599514,ARGs-OAP,mexW,mexw,multidrug
+SRR41599514,ARGs-OAP,msbA,msba,multidrug
+SRR41599514,ARGs-OAP,mtrD,mtrd,multidrug
+SRR41599514,ARGs-OAP,oqxB,oqxb,multidrug
+SRR41599514,ARGs-OAP,qacE,qace,multidrug
+SRR41599514,ARGs-OAP,qacEdelta1,qacedelta1,multidrug
+SRR41599514,ARGs-OAP,Bifidobacteria intrinsic ileS conferring resistance to mupirocin,bifidobacteriaintrinsicilesconferringresistancetomupirocin,mupirocin
+SRR41599514,ARGs-OAP,novA,nova,novobiocin
+SRR41599514,ARGs-OAP,TaeA,taea,pleuromutilin_tiamulin
+SRR41599514,ARGs-OAP,arnA,arna,polymyxin
+SRR41599514,ARGs-OAP,mcr-4.4,mcr44,polymyxin
+SRR41599514,ARGs-OAP,rosA,rosa,polymyxin
+SRR41599514,ARGs-OAP,ugd,ugd,polymyxin
+SRR41599514,ARGs-OAP,RbpA,rbpa,rifamycin
+SRR41599514,ARGs-OAP,tet(35),tet35,tetracycline
+SRR41599514,ARGs-OAP,tetB(P),tetbp,tetracycline

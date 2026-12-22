@@ -1,0 +1,9 @@
+Fecha de ejecución: 2026-12-17
+RGI 6.0.8
+CARD 3.2.6
+CARD 4.0.2
+ARGs-OAP 4.0.0
+seqtk 1.5
+rgi main: -t contig -a DIAMOND --low_quality (CARD 3.2.6 con --include_loose)
+RGI bwt: KMA; detección = cobertura media >= 10 % y >= 2 lecturas
+Submuestreo: 10/25/50/75 %, semillas 11/22/33 (seqtk sample, pares sincronizados)

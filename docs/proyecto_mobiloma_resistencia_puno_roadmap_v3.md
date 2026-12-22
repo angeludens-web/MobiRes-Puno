@@ -255,13 +255,13 @@ MobiRes-Puno/                          # GitHub
 - [x] **Figuras:** barras de contexto por muestra, mapas de contigs con genes (estilo `gggenes`) para los casos más relevantes, red gen–elemento–muestra.
 
 ### Fase 4 (Semana 6): Validación metodológica (núcleo)
-- [ ] **Reproducción de la tesis UCSM:**
+- [x] **Reproducción de la tesis UCSM:**
   1. RGI `main` sobre los contigs de MEGAHIT con **CARD 3.2.6** (misma versión que la tesis).
   2. Cruzar con `ucsm_args_anexos.csv`: ¿cuántos de los 28 y 35 genes se reproducen?
   3. Aplicar criterios estrictos (RGI *Perfect/Strict*, amplitud de cobertura ≥ 80%, identidad ≥ 80%) y reportar cuántos sobreviven. Los anexos muestran que muchos genes tienen `contig_coverage_breadth` de ~2–3% (fragmentos pequeños). Es un hallazgo a explicar con respeto: es una diferencia de criterio, no un "error" de las autoras.
-- [ ] **Comparación de herramientas:** RGI (lecturas y contigs) vs. AMRFinderPlus vs. ARGs-OAP. Índice de Jaccard por muestra y diagrama de Venn/UpSet por clase de fármaco.
-- [ ] **Curvas de profundidad:** submuestrear las lecturas al 10, 25, 50 y 75% (3 semillas cada una) y repetir ARGs-OAP + RGI bwt. Graficar la riqueza de ARGs detectados vs. profundidad. Opcional: re-ensamblar una muestra de Espinar al 50% para ver cuánto contexto móvil se pierde.
-- [ ] **Recomendación práctica:** profundidad mínima sugerida para futuros monitoreos de resistencia en Puno.
+- [x] **Comparación de herramientas:** RGI (lecturas y contigs) vs. AMRFinderPlus vs. ARGs-OAP. Índice de Jaccard por muestra y diagrama de Venn/UpSet por clase de fármaco.
+- [x] **Curvas de profundidad:** submuestrear las lecturas al 10, 25, 50 y 75% (3 semillas cada una) y repetir ARGs-OAP + RGI bwt. Graficar la riqueza de ARGs detectados vs. profundidad. Opcional: re-ensamblar una muestra de Espinar al 50% para ver cuánto contexto móvil se pierde.
+- [x] **Recomendación práctica:** profundidad mínima sugerida para futuros monitoreos de resistencia en Puno.
 
 ### Fase 5 (Semana 7, OPCIONAL): Proteínas desconocidas del mobiloma
 - [ ] Extraer proteínas de contigs de plásmido y virus (≥ 80 aa) sin hit en Pfam (`hmmsearch`, E ≤ 1e-5), AMRFinderPlus ni BacMet.
@@ -440,7 +440,7 @@ Usar el extractor reanudable del roadmap v2 (sección 5.2): ordena por longitud,
 - [ ] Ensamblajes con estadísticas; catálogo de plásmidos, virus e integrones.
 - [ ] Tabla maestra con contexto de cada ARG/MRG; fracción móvil por muestra; co-localización.
 - [ ] Comparaciones dentro de cada par.
-- [ ] Validación: reproducción UCSM, comparación de herramientas, curvas de profundidad, recomendación de profundidad.
+- [x] Validación: reproducción UCSM, comparación de herramientas, curvas de profundidad, recomendación de profundidad.
 - [ ] Repo GitHub + Zenodo (DOI) + informe con limitaciones.
 
 **Opcional**
