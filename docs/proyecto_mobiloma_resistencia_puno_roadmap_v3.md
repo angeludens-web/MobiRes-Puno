@@ -240,7 +240,7 @@ MobiRes-Puno/                          # GitHub
 - [x] `Prodigal -p meta` → `.faa`, `.fna`, `.gff`.
 - [x] **geNomad** `end-to-end`: plásmidos, virus (incluye provirus) y cromosoma.
 - [x] **CheckV** sobre los contigs virales: conservar los de calidad media o superior para el análisis de fagos (el resto se reporta aparte).
-- [x] **MOB-suite** `mob_typer` sobre los plásmidos: tipo de relaxasa (MOB), replicón (Inc) y movilidad predicha (conjugativo / movilizable / no movilizable).
+- [x] **MOB-suite** `mob_typer` sobre los plásmidos: tipo de relaxasa (MOB), replicón (Inc) y movilidad predicha (conjugativo / movilizable / no movilizable). Verificado el 21-dic-2026: 0 conjugativos en las cuatro muestras por la longitud de los contigs, no por un fallo de ejecución ([`nota_mobsuite_movilidad.md`](nota_mobsuite_movilidad.md)).
 - [x] **IntegronFinder** (`--linear --local-max`) sobre todos los contigs: integrones completos, CALIN e *In0*, y sus casetes.
 - [ ] *(Opcional)* Taxonomía de contigs con Kraken2 para sugerir hospederos de los contigs con ARG.
 - [ ] **Punto de decisión:** si en una muestra hay menos de ~5 contigs móviles con ARG/MRG, es un resultado esperable con lecturas cortas. Se reporta así y el peso del análisis se apoya en la Fase 4.
@@ -392,7 +392,7 @@ Usar el extractor reanudable del roadmap v2 (sección 5.2): ordena por longitud,
 | Calidad | Lecturas retenidas, lotes | Tabla + MultiQC | % retenido, Q30, flowcell |
 | Resistoma por lecturas | ARGs, MRGs, *intI1* por muestra | Heatmap + barras | Copias/16S, copias/célula, por millón de lecturas |
 | Contexto móvil | Genes en plásmido, fago, integrón o cromosoma | Barras apiladas + mapas de contigs | Fracción móvil (± variación entre submuestreos) |
-| Movilidad de plásmidos | Conjugativos / movilizables | Tabla MOB-suite | Tipo MOB, replicón Inc |
+| Movilidad de plásmidos | Conjugativos / movilizables (0 conjugativos: no evaluable con contigs cortos, ver 7.1) | Tabla MOB-suite | Tipo MOB, replicón Inc |
 | Co-localización | ARG + MRG en el mismo contig | Mapas de contigs + red | Distancia en kb |
 | Comparación por pares | P vs. S; Bahía vs. Chimu | Barras pareadas | *Fold-change* descriptivo |
 | Validación UCSM | Genes reproducidos / no reproducidos | Tabla + gráfico | Amplitud de cobertura, identidad |
@@ -411,6 +411,7 @@ Usar el extractor reanudable del roadmap v2 (sección 5.2): ordena por longitud,
 * **Efecto de lote:** Espinar y el lago se secuenciaron en equipos y flowcells distintos (verificado en los encabezados) y probablemente en años distintos. Las comparaciones válidas son dentro de cada par.
 * **Ubicación de Chimu:** las fuentes públicas dan coordenadas que no coinciden (~4.5 km de diferencia). Se usa la etiqueta del BioSample sin afirmar distancias.
 * **Lecturas cortas y poca profundidad:** la detección de plásmidos y de contexto móvil está subestimada. Las predicciones de geNomad y MOB-suite son probabilísticas.
+* **Movilidad de plásmidos no evaluable:** `mob_typer` no clasificó ningún contig como conjugativo en las cuatro muestras, porque marcar «conjugativo» exige relaxasa más un sistema MPF (T4SS) completo en la misma secuencia (~25–30 kb contiguos) y el ensamblaje tiene un N50 de 1,0–1,9 kb. La ejecución se verificó correcta (base instalada, todos los contigs clasificados, positivos de replicón IncFIB/IncFII y relaxasa MOBQ). En este contexto `non-mobilizable` significa «sin evidencia de movilidad en este fragmento», no «plásmido inmóvil»: no debe redactarse como ausencia real de plásmidos conjugativos. Detalle en [`nota_mobsuite_movilidad.md`](nota_mobsuite_movilidad.md).
 * **Sin metales medidos:** solo se describe la coexistencia de genes; los estudios de metales se citan como contexto de otros años.
 * **Abundancias relativas:** sin volumen filtrado de Espinar no se estiman copias por mL.
 * **ADN ≠ bacterias vivas:** detectar un gen no prueba viabilidad ni expresión.
