@@ -219,7 +219,7 @@ MobiRes-Puno/                          # GitHub
 
 ### Fase 0 (Semana 1): Preparación y verificación
 - [ ] Crear repo `MobiRes-Puno` y carpeta `MobiRes_Data` en Drive; cuentas en Galaxy Europe y Zenodo.
-- [ ] Descargar los 8 FASTQ desde ENA y verificar MD5 (sección 5.1).
+- [x] Descargar los 8 FASTQ desde ENA y verificar MD5 (sección 5.1). Verificado en Colab el 25-dic-2026: 8/8 OK, evidencia en [`results/verificacion_md5_fase0.txt`](../results/verificacion_md5_fase0.txt).
 - [x] **Verificar lotes y "concatenate":** contar combinaciones equipo:flowcell:carril en cada archivo (sección 5.1). Si Espinar contiene varias flowcells o carriles, documentarlo. No crea réplicas, pero se reporta.
 - [x] Transcribir los **Anexos 2 y 3** de la tesis UCSM a `config/ucsm_args_anexos.csv` (gen, clase, mecanismo, `contig_coverage_breadth`, `contig_percent_id`, sitio).
 - [x] Completar `samples.csv` solo con metadatos públicos, marcando "no disponible" donde corresponda.
@@ -435,7 +435,7 @@ Usar el extractor reanudable del roadmap v2 (sección 5.2): ordena por longitud,
 
 ## 8. Checklist de proyecto terminado
 **Núcleo**
-- [ ] 8 FASTQ descargados con MD5 verificado y tabla de lotes.
+- [x] 8 FASTQ descargados con MD5 verificado y tabla de lotes ([`results/verificacion_md5_fase0.txt`](../results/verificacion_md5_fase0.txt), [`results/lotes_secuenciacion.txt`](../results/lotes_secuenciacion.txt)).
 - [x] `ucsm_args_anexos.csv` transcrito.
 - [x] MultiQC + resistoma por lecturas (ARGs, MRGs, *intI1*) normalizado.
 - [ ] Ensamblajes con estadísticas; catálogo de plásmidos, virus e integrones.
