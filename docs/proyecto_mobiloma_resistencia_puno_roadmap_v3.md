@@ -233,7 +233,7 @@ MobiRes-Puno/                          # GitHub
 - [x] **MRGs por lecturas:** `DIAMOND blastx` contra BacMet EXP (umbrales declarados, p. ej. identidad ≥ 80% y alineamiento ≥ 25 aa), normalizado por millón de lecturas.
 - [x] ***intI1* por lecturas:** `DIAMOND blastx` contra una secuencia de referencia de IntI1 de clase 1 (NCBI). Comparar el orden de magnitud con el qPCR de 2019 solo como contexto.
 - [ ] Kraken2 + Bracken en Galaxy (contexto taxonómico, no resultado central).
-- [ ] **Hitos:** heatmap de clases de ARGs y MRGs por muestra; tabla de *intI1* normalizado.
+- [x] **Hitos:** heatmap de clases de ARGs (presencia, ARGs-OAP) y MRGs (log10 RPM) por muestra en [results/figuras_fase1/](../results/figuras_fase1/) (script `src/figura_heatmap_fase1.py`); tabla de *intI1* normalizado en [results/intI1_lecturas.csv](../results/intI1_lecturas.csv). Salvedad: el heatmap de ARGs muestra número de genes distintos por clase (presencia), no abundancia normalizada, porque la tabla de abundancia de ARGs-OAP solo está en Drive.
 
 ### Fase 2 (Semanas 3–4): Ensamblaje y mobiloma
 - [x] MEGAHIT por muestra (`--min-contig-len 500`) en Colab (notebook 02; Galaxy como alternativa); reportar N50, nº de contigs ≥ 1 kb y % de lecturas que mapean de vuelta (minimap2 + samtools → `ensamblaje_resumen.csv`).
