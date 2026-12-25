@@ -1,0 +1,16 @@
+Verificacion MD5 de los 8 FASTQ (Fase 0)
+Fuente: salida de la celda 3 de notebooks/00_descarga_verificacion.ipynb ejecutada en Colab (2026-12-25).
+Referencia: config/urls_md5.tsv.
+Nota: transcrito de la salida visible en el cuaderno; el cuaderno no escribe un log en archivo.
+Resultado en la ultima ejecucion: todos los archivos tomados de copias locales (/content/work/raw) con MD5 correcto.
+Ejecucion previa: copias de Drive (MobiRes_Data/00_raw) con MD5 correcto.
+
+[local OK] SRR41376980_1.fastq.gz: OK
+[local OK] SRR41376980_2.fastq.gz: OK
+[local OK] SRR41376979_1.fastq.gz: OK
+[local OK] SRR41376979_2.fastq.gz: OK
+[local OK] SRR41599513_1.fastq.gz: OK
+[local OK] SRR41599513_2.fastq.gz: OK
+[local OK] SRR41599514_1.fastq.gz: OK
+[local OK] SRR41599514_2.fastq.gz: OK
+Archivos con falla: 0 de 8

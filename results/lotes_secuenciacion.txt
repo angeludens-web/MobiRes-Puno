@@ -1,0 +1,23 @@
+Auditoria de lotes (equipo:flowcell:carril) - Fase 0
+Fuente: salida de la celda 5 de notebooks/00_descarga_verificacion.ipynb ejecutada en Colab (runtime CPU, 2026-12-25).
+Nota: transcrito de la salida visible en el cuaderno; el archivo original queda en Drive (MobiRes_Data/00_raw/lotes_secuenciacion.txt).
+Formato de cada linea: conteo  equipo:flowcell:carril  (encabezado R1 de cada archivo).
+
+== SRR41376979_1.fastq.gz
+10641928 A00126:HLGGLDSX3:2
+
+== SRR41376980_1.fastq.gz
+11717354 A00126:HLGGLDSX3:2
+
+== SRR41599513_1.fastq.gz
+5643902 A01940:HT3V3DSX3:3
+
+== SRR41599514_1.fastq.gz
+5863208 A01940:HT3V3DSX3:3
+
+Fase 0 completada.
+
+Lectura: dos combinaciones equipo:flowcell:carril, una por lote de secuenciacion.
+Lote A (SRR41376979/80): A00126, flowcell HLGGLDSX3, carril 2.
+Lote B (SRR41599513/14): A01940, flowcell HT3V3DSX3, carril 3.
+Los conteos de lecturas R1 coinciden con qc_fastp_resumen.csv (10.64M, 11.72M, 5.64M, 5.86M).
