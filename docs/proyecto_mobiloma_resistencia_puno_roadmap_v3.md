@@ -264,13 +264,15 @@ MobiRes-Puno/                          # GitHub
 - [x] **Recomendación práctica:** profundidad mínima sugerida para futuros monitoreos de resistencia en Puno.
 
 ### Fase 5 (Semana 7, OPCIONAL): Proteínas desconocidas del mobiloma
-- [ ] Extraer proteínas de contigs de plásmido y virus (≥ 80 aa) sin hit en Pfam (`hmmsearch`, E ≤ 1e-5), AMRFinderPlus ni BacMet.
-- [ ] Deduplicar (`MMseqs2 easy-cluster --min-seq-id 0.9 -c 0.8`).
-- [ ] Embeddings ESM-2 (35M para piloto; 650M final) con el extractor de la sección 5.4.
-- [ ] Referencia etiquetada: proteínas anotadas del mismo mobiloma (relaxasas, integrasas, proteínas de fago, ARGs/MRGs).
-- [ ] k-NN calibrado (retener ~10% de la referencia por clústeres al 30% de identidad y usar secuencias barajadas como control negativo).
-- [ ] ESMFold sobre las 10–30 mejores candidatas (pLDDT ≥ 70) y Foldseek web (AlphaFold DB / PDB).
-- [ ] Reportar como **hipótesis priorizadas**, nunca como funciones confirmadas.
+- [x] Extraer proteínas de contigs de plásmido y virus (≥ 80 aa) sin hit en Pfam (`hmmsearch`, E ≤ 1e-5), AMRFinderPlus ni BacMet. Pfam-A completo verificado (658 389 433 bytes comprimidos; 33 449 hits en `pfam_mobilome.tblout`).
+- [x] Deduplicar (`MMseqs2 easy-cluster --min-seq-id 0.9 -c 0.8`). Conjunto final para embeddings: 20 625 proteínas (nr90, 80–500 aa).
+- [x] Embeddings ESM-2 35M (piloto) con el extractor de la sección 5.4. El modelo 650M queda pendiente.
+- [x] Referencia etiquetada: proteínas anotadas del mismo mobiloma (relaxasas, integrasas, proteínas de fago, ARGs/MRGs).
+- [x] k-NN con reserva sin fuga (~10 % de la referencia por clústeres al 30 % de identidad) y control barajado. Resultado en reserva (n = 619): exactitud 0.987, barajada 0.960, clase mayoritaria 0.960.
+  - **Limitación por clase:** solo fago cumple precisión ≥ 0.9 (0.990, recall 1.0). Integrasa: precisión 0.882 (n = 15). ARG_MRG: precisión 1.0 pero recall 0.25 (n = 8, 2 predicciones). Relaxasa: sin predicciones (n = 2). El umbral global de 0.887 no protege a las clases minoritarias.
+- [ ] ESMFold sobre las 10–30 mejores candidatas (pLDDT ≥ 70). Requiere GPU y aprobación explícita.
+- [ ] Foldseek web (AlphaFold DB / PDB) sobre las candidatas plegadas.
+- [x] Reportar como **hipótesis priorizadas**, nunca como funciones confirmadas. Decisión: solo las predicciones de fago se consideran validadas; integrasa, ARG_MRG y relaxasa son exploratorias.
 
 ### Fase 6 (Semana 8): Integración y cierre
 - [ ] Figuras finales y tablas de métodos (versiones de herramientas y bases con fecha).
