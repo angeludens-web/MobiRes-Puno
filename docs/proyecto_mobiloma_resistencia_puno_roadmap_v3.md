@@ -271,7 +271,7 @@ MobiRes-Puno/                          # GitHub
 - [x] k-NN con reserva sin fuga (~10 % de la referencia por clústeres al 30 % de identidad) y control barajado. Resultado en reserva (n = 619): exactitud 0.987, barajada 0.960, clase mayoritaria 0.960.
   - **Limitación por clase:** solo fago cumple precisión ≥ 0.9 (0.990, recall 1.0). Integrasa: precisión 0.882 (n = 15). ARG_MRG: precisión 1.0 pero recall 0.25 (n = 8, 2 predicciones). Relaxasa: sin predicciones (n = 2). El umbral global de 0.887 no protege a las clases minoritarias.
 - [x] ESMFold sobre las 10–30 mejores candidatas (pLDDT ≥ 70). Evidencia: 30 plegadas en T4 con precisión mixta (ESM-2 fp16, trunk fp32); 29 de 30 con pLDDT medio ≥ 70 (rango 36.7–95.8); 30 PDB y `candidatos_esmfold.csv` verificados en `06_esm/`. Solo 1 candidata (`SRR41599513_k141_109286_4`) queda por debajo de 70.
-- [ ] Foldseek web (AlphaFold DB / PDB) sobre las candidatas plegadas.
+- [x] Foldseek web (AlphaFold DB / PDB) sobre las candidatas plegadas. Evidencia: 30 de 30 con hit en AFDB50 (probabilidad 1.0000 en todas; PDB100 sin hits mejores). Todos los mejores hits son proteínas de cápside, portal, terminasa o conector de fagos (p. ej., N4-gp56 major capsid, Phage portal, Terminase large subunit). Tabla en `results/candidatos_foldseek.csv`. Esto respalda la hipótesis de fago, aunque las predicciones de función son de homología estructural, no experimentales.
 - [x] Reportar como **hipótesis priorizadas**, nunca como funciones confirmadas. Decisión: solo las predicciones de fago se consideran validadas; integrasa, ARG_MRG y relaxasa son exploratorias.
 
 ### Fase 6 (Semana 8): Integración y cierre
